@@ -1,0 +1,8 @@
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:108:23:FDCAN_TxHeaderTypeDef CANcomm::getTxHeader(uint16_t)	16	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:135:6:void CANcomm::init()	32	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:217:6:void CANcomm::sendSCData()	16	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:252:6:void CANcomm::rxDataHandler(const RxData&)	24	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:289:10:void referee_handle_RobotStatus(const RefereeType_RobotStatus_t*)	0	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:292:10:void referee_handle_PowerHeatData(const RefereeType_PowerHeatData_t*)	0	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:296:10:void FDCAN3_IT0_IRQHandler()	16	static
+D:/code/rm/supercap/new/software/control/src/communication/Communication.cpp:336:1:cpp)	16	static

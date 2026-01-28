@@ -1,0 +1,3 @@
+D:/code/rm/supercap/new/software/control/src/UserTask.cpp:26:6:void tickCallback(TIM_HandleTypeDef*)	8	static
+D:/code/rm/supercap/new/software/control/src/UserTask.cpp:166:6:void init()	16	static
+D:/code/rm/supercap/new/software/control/src/UserTask.cpp:222:10:void systemStart()	8	static
