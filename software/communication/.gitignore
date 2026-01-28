@@ -35,7 +35,7 @@ build/compile_commands.json
 debug/
 *.jdebug.user
 
-# Python (Upper 目录相关)
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -49,9 +49,6 @@ venv/
 Thumbs.db
 ehthumbs.db
 Desktop.ini
-
-# 达妙的can sdk
-Upper/canSDK
 
 # ai
 .CLAUDE.md
