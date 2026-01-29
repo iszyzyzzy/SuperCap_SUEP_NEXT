@@ -1,33 +1,33 @@
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:17:6:void HRTIM::startTimer()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:26:6:void HRTIM::stopTimer()	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:35:6:bool HRTIM::enableOutputAB()	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:46:6:bool HRTIM::enableOutputE(float)	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:58:6:void HRTIM::disableOutputE()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:64:6:void HRTIM::disableOutputAB()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:74:6:void HRTIM::modeStateMachine()	4	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:221:6:void ADC::initAnalog()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:239:6:void ADC::initADC()	24	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:270:6:void ADC::updateADCmf()	4	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:367:6:void ADC::updateADClf()	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:390:6:void PowerControl::powerOnOffControl()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:417:6:void PowerControl::setInductorCurrent()	40	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:430:6:void PowerControl::updateMFLoop()	24	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:511:6:void PowerControl::updateRefereePower(uint16_t, uint16_t, const uint32_t&)	4	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:536:6:void PowerControl::checkRxDataTimeout(const uint32_t&)	4	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:563:6:void Protection::errorHandlerLF()	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:592:6:void Protection::checkLowBattery()	0	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:619:6:void Protection::checkShortCircuit()	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:667:6:void Protection::checkEfficiency()	0	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:676:6:void Protection::hrtimFaultHandler()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:710:6:void Protection::configAWDG()	4	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:719:6:void Protection::checkHardwareUID()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:739:6:void Protection::autoClearError()	16	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:749:6:void Protection::manualClearError()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:764:6:void CAPARR::updateMaxCurrent()	0	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:783:6:void CAPARR::updateCurrentforEstimation()	0	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:788:10:uint16_t CAPARR::getMaxPowerFeedback()	0	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:802:6:void CAPARR::restartEstimation(const uint32_t&)	4	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:810:6:void CAPARR::estimateCapacity(const uint32_t&)	0	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:862:6:void HRTIM1_Master_IRQHandler()	48	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:967:6:void HRTIM1_FLT_IRQHandler()	8	static
-D:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp:971:1:cpp)	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:17:6:void HRTIM::startTimer()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:26:6:void HRTIM::stopTimer()	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:35:6:bool HRTIM::enableOutputAB()	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:46:6:bool HRTIM::enableOutputE(float)	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:58:6:void HRTIM::disableOutputE()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:64:6:void HRTIM::disableOutputAB()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:74:6:void HRTIM::modeStateMachine()	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:221:6:void ADC::initAnalog()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:239:6:void ADC::initADC()	24	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:270:6:void ADC::updateADCmf()	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:367:6:void ADC::updateADClf()	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:390:6:void PowerControl::powerOnOffControl()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:417:6:void PowerControl::setInductorCurrent()	40	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:430:6:void PowerControl::updateMFLoop()	24	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:512:6:void PowerControl::updateRefereePower(uint16_t, uint16_t, const uint32_t&)	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:537:6:void PowerControl::checkRxDataTimeout(const uint32_t&)	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:564:6:void Protection::errorHandlerLF()	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:593:6:void Protection::checkLowBattery()	0	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:620:6:void Protection::checkShortCircuit()	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:668:6:void Protection::checkEfficiency()	0	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:677:6:void Protection::hrtimFaultHandler()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:711:6:void Protection::configAWDG()	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:720:6:void Protection::checkHardwareUID()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:740:6:void Protection::autoClearError()	16	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:750:6:void Protection::manualClearError()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:765:6:void CAPARR::updateMaxCurrent()	0	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:784:6:void CAPARR::updateCurrentforEstimation()	0	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:789:10:uint16_t CAPARR::getMaxPowerFeedback()	0	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:803:6:void CAPARR::restartEstimation(const uint32_t&)	4	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:811:6:void CAPARR::estimateCapacity(const uint32_t&)	0	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:863:6:void HRTIM1_Master_IRQHandler()	48	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:968:6:void HRTIM1_FLT_IRQHandler()	8	static
+D:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp:972:1:cpp)	4	static

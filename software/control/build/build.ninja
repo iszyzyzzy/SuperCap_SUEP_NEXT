@@ -39,7 +39,7 @@ include CMakeFiles/rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
-cmake_ninja_workdir = D$:/code/rm/supercap/new/software/control/build/
+cmake_ninja_workdir = D$:/code/rm/supercap/新建文件夹/new/software/control/build/
 # =============================================================================
 # Object build statements for EXECUTABLE target firmware.elf
 
@@ -49,12 +49,12 @@ cmake_ninja_workdir = D$:/code/rm/supercap/new/software/control/build/
 
 build cmake_object_order_depends_target_firmware.elf: phony || cmake_object_order_depends_target_app_lib cmake_object_order_depends_target_cube_bsp cmake_object_order_depends_target_referee_unit_sdk
 
-build CMakeFiles/firmware.elf.dir/startup_stm32g474xx.s.obj: ASM_COMPILER__firmware.2eelf_unscanned_Fastest D$:/code/rm/supercap/new/software/control/startup_stm32g474xx.s || cmake_object_order_depends_target_firmware.elf
+build CMakeFiles/firmware.elf.dir/startup_stm32g474xx.s.obj: ASM_COMPILER__firmware.2eelf_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/startup_stm32g474xx.s || cmake_object_order_depends_target_firmware.elf
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\firmware.elf.dir\startup_stm32g474xx.s.obj.d
-  FLAGS = -mcpu=cortex-m4 -mthumb -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -mcpu=cortex-m4 -mthumb -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = CMakeFiles\firmware.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\firmware.elf.dir
   TARGET_COMPILE_PDB = CMakeFiles\firmware.elf.dir\
@@ -71,10 +71,10 @@ build CMakeFiles/firmware.elf.dir/startup_stm32g474xx.s.obj: ASM_COMPILER__firmw
 
 build firmware.elf: CXX_EXECUTABLE_LINKER__firmware.2eelf_Fastest CMakeFiles/firmware.elf.dir/startup_stm32g474xx.s.obj | src/libapp_lib.a lib/cube/libcube_bsp.a referee/libreferee_unit_sdk.a || lib/cube/libcube_bsp.a referee/libreferee_unit_sdk.a src/libapp_lib.a
   CONFIG = Fastest
-  LINK_FLAGS = -Wl,--gc-sections -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -TD:/code/rm/supercap/new/software/control/stm32g474rbtx_flash.ld -specs=nano.specs --specs=nosys.specs -Wl,--gc-sections -Wl,-Map=D:/code/rm/supercap/new/software/control/build/firmware.map
+  LINK_FLAGS = -Wl,--gc-sections -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -TD:/code/rm/supercap/新建文件夹/new/software/control/stm32g474rbtx_flash.ld -specs=nano.specs --specs=nosys.specs -Wl,--gc-sections -Wl,-Map=D:/code/rm/supercap/新建文件夹/new/software/control/build/firmware.map
   LINK_LIBRARIES = src/libapp_lib.a  lib/cube/libcube_bsp.a  referee/libreferee_unit_sdk.a
   OBJECT_DIR = CMakeFiles\firmware.elf.dir
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build && arm-none-eabi-objcopy -O ihex D:/code/rm/supercap/new/software/control/build/firmware.elf firmware.hex && arm-none-eabi-objcopy -O binary D:/code/rm/supercap/new/software/control/build/firmware.elf firmware.bin && C:\msys64\mingw64\bin\cmake.exe -DCMAKE_SIZE=arm-none-eabi-size -DELF_FILE=D:/code/rm/supercap/new/software/control/build/firmware.elf -DLINKER_SCRIPT=D:/code/rm/supercap/new/software/control/stm32g474rbtx_flash.ld -P D:/code/rm/supercap/new/software/control/cmake/check_memory.cmake"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build && arm-none-eabi-objcopy -O ihex D:/code/rm/supercap/新建文件夹/new/software/control/build/firmware.elf firmware.hex && arm-none-eabi-objcopy -O binary D:/code/rm/supercap/新建文件夹/new/software/control/build/firmware.elf firmware.bin && C:\msys64\mingw64\bin\cmake.exe -DCMAKE_SIZE=arm-none-eabi-size -DELF_FILE=D:/code/rm/supercap/新建文件夹/new/software/control/build/firmware.elf -DLINKER_SCRIPT=D:/code/rm/supercap/新建文件夹/new/software/control/stm32g474rbtx_flash.ld -P D:/code/rm/supercap/新建文件夹/new/software/control/cmake/check_memory.cmake"
   PRE_LINK = cd .
   TARGET_COMPILE_PDB = CMakeFiles\firmware.elf.dir\
   TARGET_FILE = firmware.elf
@@ -86,7 +86,7 @@ build firmware.elf: CXX_EXECUTABLE_LINKER__firmware.2eelf_Fastest CMakeFiles/fir
 # Utility command for edit_cache
 
 build CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -97,7 +97,7 @@ build edit_cache: phony CMakeFiles/edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\new\software\control -BD:\code\rm\supercap\new\software\control\build"
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\新建文件夹\new\software\control -BD:\code\rm\supercap\新建文件夹\new\software\control\build"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -106,7 +106,7 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# D:/code/rm/supercap/new/software/control/CMakeLists.txt
+# D:/code/rm/supercap/新建文件夹/new/software/control/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -118,504 +118,504 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_cube_bsp: phony || .
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/comm.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/comm.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/comm.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/comm.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\comm.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/adc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/adc.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/adc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/adc.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\adc.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/comp.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/comp.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/comp.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/comp.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\comp.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/dac.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/dac.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/dac.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/dac.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\dac.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/dma.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/dma.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/dma.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/dma.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\dma.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/fdcan.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/fdcan.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/fdcan.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/fdcan.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\fdcan.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/gpio.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/gpio.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/gpio.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/gpio.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\gpio.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/hrtim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/hrtim.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/hrtim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/hrtim.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\hrtim.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/iwdg.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/iwdg.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/iwdg.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/iwdg.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\iwdg.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/stm32g4xx_hal_msp.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/stm32g4xx_hal_msp.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/stm32g4xx_hal_msp.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/stm32g4xx_hal_msp.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\stm32g4xx_hal_msp.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/stm32g4xx_it.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/stm32g4xx_it.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/stm32g4xx_it.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/stm32g4xx_it.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\stm32g4xx_it.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/syscalls.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/syscalls.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/syscalls.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/syscalls.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\syscalls.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/sysmem.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/sysmem.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/sysmem.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/sysmem.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\sysmem.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/system_stm32g4xx.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/system_stm32g4xx.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/system_stm32g4xx.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/system_stm32g4xx.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\system_stm32g4xx.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/tim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/tim.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/tim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/tim.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\tim.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/usart.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Core/Src/usart.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Core/Src/usart.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Src/usart.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src\usart.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Core\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_adc_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_adc.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_adc.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_comp.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_comp.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_comp.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_comp.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_comp.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_cortex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_cortex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_dac_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dac.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_dac.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_dma_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_dma.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_exti.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_exti.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_fdcan.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_fdcan.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_flash_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ramfunc.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_flash_ramfunc.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_flash.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_gpio.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_gpio.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_hrtim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_hrtim.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_hrtim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_hrtim.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_hrtim.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_iwdg.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_iwdg.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_iwdg.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_iwdg.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_iwdg.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_pwr_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_pwr.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_pwr.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_rcc_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_rcc.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_rcc.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_tim_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_tim.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_tim.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart_ex.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_uart_ex.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal_uart.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_hal.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
   TARGET_PDB = lib\cube\libcube_bsp.pdb
   TARGET_SUPPORT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
 
-build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_adc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_adc.c || cmake_object_order_depends_target_cube_bsp
+build lib/cube/CMakeFiles/cube_bsp.dir/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_adc.c.obj: C_COMPILER__cube_bsp_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_ll_adc.c || cmake_object_order_depends_target_cube_bsp
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src\stm32g4xx_ll_adc.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
   OBJECT_DIR = lib\cube\CMakeFiles\cube_bsp.dir
   OBJECT_FILE_DIR = lib\cube\CMakeFiles\cube_bsp.dir\Drivers\STM32G4xx_HAL_Driver\Src
   TARGET_COMPILE_PDB = lib\cube\CMakeFiles\cube_bsp.dir\
@@ -645,7 +645,7 @@ build lib/cube/libcube_bsp.a: C_STATIC_LIBRARY_LINKER__cube_bsp_Fastest lib/cube
 # Utility command for edit_cache
 
 build lib/cube/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build\lib\cube && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build\lib\cube && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -656,7 +656,7 @@ build lib/cube/edit_cache: phony lib/cube/CMakeFiles/edit_cache.util
 # Utility command for rebuild_cache
 
 build lib/cube/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build\lib\cube && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\new\software\control -BD:\code\rm\supercap\new\software\control\build"
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build\lib\cube && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\新建文件夹\new\software\control -BD:\code\rm\supercap\新建文件夹\new\software\control\build"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -665,7 +665,7 @@ build lib/cube/rebuild_cache: phony lib/cube/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# D:/code/rm/supercap/new/software/control/CMakeLists.txt
+# D:/code/rm/supercap/新建文件夹/new/software/control/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -677,11 +677,11 @@ build lib/cube/rebuild_cache: phony lib/cube/CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_referee_unit_sdk: phony || .
 
-build referee/CMakeFiles/referee_unit_sdk.dir/src/referee_unit_sdk.c.obj: C_COMPILER__referee_unit_sdk_unscanned_Fastest D$:/code/rm/supercap/new/software/sdk/referee/src/referee_unit_sdk.c || cmake_object_order_depends_target_referee_unit_sdk
+build referee/CMakeFiles/referee_unit_sdk.dir/src/referee_unit_sdk.c.obj: C_COMPILER__referee_unit_sdk_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/sdk/referee/src/referee_unit_sdk.c || cmake_object_order_depends_target_referee_unit_sdk
   CONFIG = Fastest
   DEP_FILE = referee\CMakeFiles\referee_unit_sdk.dir\src\referee_unit_sdk.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/sdk/referee/./include -ID:/code/rm/supercap/new/software/sdk/referee/./src
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./src
   OBJECT_DIR = referee\CMakeFiles\referee_unit_sdk.dir
   OBJECT_FILE_DIR = referee\CMakeFiles\referee_unit_sdk.dir\src
   TARGET_COMPILE_PDB = referee\CMakeFiles\referee_unit_sdk.dir\
@@ -711,7 +711,7 @@ build referee/libreferee_unit_sdk.a: C_STATIC_LIBRARY_LINKER__referee_unit_sdk_F
 # Utility command for edit_cache
 
 build referee/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build\referee && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build\referee && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -722,7 +722,7 @@ build referee/edit_cache: phony referee/CMakeFiles/edit_cache.util
 # Utility command for rebuild_cache
 
 build referee/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build\referee && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\new\software\control -BD:\code\rm\supercap\new\software\control\build"
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build\referee && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\新建文件夹\new\software\control -BD:\code\rm\supercap\新建文件夹\new\software\control\build"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -731,7 +731,7 @@ build referee/rebuild_cache: phony referee/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# D:/code/rm/supercap/new/software/control/CMakeLists.txt
+# D:/code/rm/supercap/新建文件夹/new/software/control/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
@@ -743,84 +743,84 @@ build referee/rebuild_cache: phony referee/CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_app_lib: phony || cmake_object_order_depends_target_cube_bsp cmake_object_order_depends_target_referee_unit_sdk
 
-build src/CMakeFiles/app_lib.dir/main.c.obj: C_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/main.c || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/main.c.obj: C_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/main.c || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\main.c.obj.d
-  FLAGS = -std=gnu11 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu11 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
   TARGET_PDB = src\libapp_lib.pdb
   TARGET_SUPPORT_DIR = src\CMakeFiles\app_lib.dir
 
-build src/CMakeFiles/app_lib.dir/communication/Communication.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/communication/Communication.cpp || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/communication/Communication.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/communication/Communication.cpp || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\communication\Communication.cpp.obj.d
-  FLAGS = -std=gnu++17 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu++17 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir\communication
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
   TARGET_PDB = src\libapp_lib.pdb
   TARGET_SUPPORT_DIR = src\CMakeFiles\app_lib.dir
 
-build src/CMakeFiles/app_lib.dir/communication/Interface.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/communication/Interface.cpp || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/communication/Interface.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/communication/Interface.cpp || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\communication\Interface.cpp.obj.d
-  FLAGS = -std=gnu++17 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu++17 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir\communication
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
   TARGET_PDB = src\libapp_lib.pdb
   TARGET_SUPPORT_DIR = src\CMakeFiles\app_lib.dir
 
-build src/CMakeFiles/app_lib.dir/control/PowerManager.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/control/PowerManager.cpp || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/control/PowerManager.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/control/PowerManager.cpp || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\control\PowerManager.cpp.obj.d
-  FLAGS = -std=gnu++17 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu++17 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir\control
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
   TARGET_PDB = src\libapp_lib.pdb
   TARGET_SUPPORT_DIR = src\CMakeFiles\app_lib.dir
 
-build src/CMakeFiles/app_lib.dir/utils/Utility.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/utils/Utility.cpp || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/utils/Utility.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/utils/Utility.cpp || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\utils\Utility.cpp.obj.d
-  FLAGS = -std=gnu++17 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu++17 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir\utils
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
   TARGET_PDB = src\libapp_lib.pdb
   TARGET_SUPPORT_DIR = src\CMakeFiles\app_lib.dir
 
-build src/CMakeFiles/app_lib.dir/UserTask.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/UserTask.cpp || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/UserTask.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/UserTask.cpp || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\UserTask.cpp.obj.d
-  FLAGS = -std=gnu++17 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu++17 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
   TARGET_PDB = src\libapp_lib.pdb
   TARGET_SUPPORT_DIR = src\CMakeFiles\app_lib.dir
 
-build src/CMakeFiles/app_lib.dir/config/OnBoardConfig.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/new/software/control/src/config/OnBoardConfig.cpp || cmake_object_order_depends_target_app_lib
+build src/CMakeFiles/app_lib.dir/config/OnBoardConfig.cpp.obj: CXX_COMPILER__app_lib_unscanned_Fastest D$:/code/rm/supercap/新建文件夹/new/software/control/src/config/OnBoardConfig.cpp || cmake_object_order_depends_target_app_lib
   CONFIG = Fastest
   DEFINES = -DSTM32G474xx -DUSE_HAL_DRIVER
   DEP_FILE = src\CMakeFiles\app_lib.dir\config\OnBoardConfig.cpp.obj.d
-  FLAGS = -std=gnu++17 -O3 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
-  INCLUDES = -ID:/code/rm/supercap/new/software/control/src/. -ID:/code/rm/supercap/new/software/control/src/./config -ID:/code/rm/supercap/new/software/control/src/./communication -ID:/code/rm/supercap/new/software/control/src/./control -ID:/code/rm/supercap/new/software/control/src/./utils -ID:/code/rm/supercap/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/new/software/sdk/referee/./include
+  FLAGS = -std=gnu++17 -O3 -fexec-charset=utf-8 -finput-charset=utf-8 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -fdata-sections -ffunction-sections -fstack-usage -Wall -Wextra -Wshadow -Wdouble-promotion -Wlogical-op -Wpointer-arith
+  INCLUDES = -ID:/code/rm/supercap/新建文件夹/new/software/control/src/. -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./config -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./communication -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./control -ID:/code/rm/supercap/新建文件夹/new/software/control/src/./utils -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Core/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/CMSIS/Device/ST/STM32G4xx/Include -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc -ID:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -ID:/code/rm/supercap/新建文件夹/new/software/sdk/referee/./include
   OBJECT_DIR = src\CMakeFiles\app_lib.dir
   OBJECT_FILE_DIR = src\CMakeFiles\app_lib.dir\config
   TARGET_COMPILE_PDB = src\CMakeFiles\app_lib.dir\
@@ -850,7 +850,7 @@ build src/libapp_lib.a: CXX_STATIC_LIBRARY_LINKER__app_lib_Fastest src/CMakeFile
 # Utility command for edit_cache
 
 build src/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build\src && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build\src && C:\msys64\mingw64\bin\cmake.exe -E echo "No interactive CMake dialog available.""
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -861,7 +861,7 @@ build src/edit_cache: phony src/CMakeFiles/edit_cache.util
 # Utility command for rebuild_cache
 
 build src/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\new\software\control\build\src && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\new\software\control -BD:\code\rm\supercap\new\software\control\build"
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\code\rm\supercap\新建文件夹\new\software\control\build\src && C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\新建文件夹\new\software\control -BD:\code\rm\supercap\新建文件夹\new\software\control\build"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -889,28 +889,28 @@ build referee_unit_sdk: phony referee/libreferee_unit_sdk.a
 # =============================================================================
 
 #############################################
-# Folder: D:/code/rm/supercap/new/software/control/build
+# Folder: D:/code/rm/supercap/新建文件夹/new/software/control/build
 
 build all: phony firmware.elf lib/cube/all referee/all src/all
 
 # =============================================================================
 
 #############################################
-# Folder: D:/code/rm/supercap/new/software/control/build/lib/cube
+# Folder: D:/code/rm/supercap/新建文件夹/new/software/control/build/lib/cube
 
 build lib/cube/all: phony lib/cube/libcube_bsp.a
 
 # =============================================================================
 
 #############################################
-# Folder: D:/code/rm/supercap/new/software/control/build/referee
+# Folder: D:/code/rm/supercap/新建文件夹/new/software/control/build/referee
 
 build referee/all: phony referee/libreferee_unit_sdk.a
 
 # =============================================================================
 
 #############################################
-# Folder: D:/code/rm/supercap/new/software/control/build/src
+# Folder: D:/code/rm/supercap/新建文件夹/new/software/control/build/src
 
 build src/all: phony src/libapp_lib.a
 
@@ -921,14 +921,14 @@ build src/all: phony src/libapp_lib.a
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja D$:/code/rm/supercap/new/software/control/build/cmake_install.cmake D$:/code/rm/supercap/new/software/control/build/lib/cube/cmake_install.cmake D$:/code/rm/supercap/new/software/control/build/referee/cmake_install.cmake D$:/code/rm/supercap/new/software/control/build/src/cmake_install.cmake: RERUN_CMAKE | C$:/msys64/mingw64/share/cmake/Modules/CMakeASMCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeASMInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-ASM.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectASMLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.0/CMakeASMCompiler.cmake CMakeFiles/4.2.0/CMakeCCompiler.cmake CMakeFiles/4.2.0/CMakeCXXCompiler.cmake CMakeFiles/4.2.0/CMakeSystem.cmake D$:/code/rm/supercap/new/software/control/CMakeLists.txt D$:/code/rm/supercap/new/software/control/cmake/arm-none-eabi.cmake D$:/code/rm/supercap/new/software/control/cmake/stm32g474.cmake D$:/code/rm/supercap/new/software/control/lib/cube/CMakeLists.txt D$:/code/rm/supercap/new/software/control/src/CMakeLists.txt D$:/code/rm/supercap/new/software/sdk/referee/CMakeLists.txt
+build build.ninja D$:/code/rm/supercap/新建文件夹/new/software/control/build/cmake_install.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/build/lib/cube/cmake_install.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/build/referee/cmake_install.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/build/src/cmake_install.cmake: RERUN_CMAKE | C$:/msys64/mingw64/share/cmake/Modules/CMakeASMCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeASMInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-ASM.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectASMLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.0/CMakeASMCompiler.cmake CMakeFiles/4.2.0/CMakeCCompiler.cmake CMakeFiles/4.2.0/CMakeCXXCompiler.cmake CMakeFiles/4.2.0/CMakeSystem.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/CMakeLists.txt D$:/code/rm/supercap/新建文件夹/new/software/control/cmake/arm-none-eabi.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/cmake/stm32g474.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/CMakeLists.txt D$:/code/rm/supercap/新建文件夹/new/software/control/src/CMakeLists.txt D$:/code/rm/supercap/新建文件夹/new/software/sdk/referee/CMakeLists.txt
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/msys64/mingw64/share/cmake/Modules/CMakeASMCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeASMInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-ASM.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectASMLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.0/CMakeASMCompiler.cmake CMakeFiles/4.2.0/CMakeCCompiler.cmake CMakeFiles/4.2.0/CMakeCXXCompiler.cmake CMakeFiles/4.2.0/CMakeSystem.cmake D$:/code/rm/supercap/new/software/control/CMakeLists.txt D$:/code/rm/supercap/new/software/control/cmake/arm-none-eabi.cmake D$:/code/rm/supercap/new/software/control/cmake/stm32g474.cmake D$:/code/rm/supercap/new/software/control/lib/cube/CMakeLists.txt D$:/code/rm/supercap/new/software/control/src/CMakeLists.txt D$:/code/rm/supercap/new/software/sdk/referee/CMakeLists.txt: phony
+build C$:/msys64/mingw64/share/cmake/Modules/CMakeASMCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeASMInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCCompilerABI.c C$:/msys64/mingw64/share/cmake/Modules/CMakeCInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompiler.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp C$:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeCompilerIdDetection.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeFindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeNinjaFindMake.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystem.cmake.in C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestASMCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/CMakeTestCompilerCommon.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-ASM.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-C.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectASMLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake C$:/msys64/mingw64/share/cmake/Modules/Internal/FeatureTesting.cmake C$:/msys64/mingw64/share/cmake/Modules/Platform/Generic.cmake CMakeCache.txt CMakeFiles/4.2.0/CMakeASMCompiler.cmake CMakeFiles/4.2.0/CMakeCCompiler.cmake CMakeFiles/4.2.0/CMakeCXXCompiler.cmake CMakeFiles/4.2.0/CMakeSystem.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/CMakeLists.txt D$:/code/rm/supercap/新建文件夹/new/software/control/cmake/arm-none-eabi.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/cmake/stm32g474.cmake D$:/code/rm/supercap/新建文件夹/new/software/control/lib/cube/CMakeLists.txt D$:/code/rm/supercap/新建文件夹/new/software/control/src/CMakeLists.txt D$:/code/rm/supercap/新建文件夹/new/software/sdk/referee/CMakeLists.txt: phony
 
 
 #############################################

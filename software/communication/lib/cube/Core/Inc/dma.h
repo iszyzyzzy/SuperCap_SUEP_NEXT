@@ -26,7 +26,7 @@ extern "C" {
 #endif
 
 /* Includes ------------------------------------------------------------------*/
-#include "main.h"
+#include "comm.h"
 
 /* DMA memory to memory transfer handles -------------------------------------*/
 

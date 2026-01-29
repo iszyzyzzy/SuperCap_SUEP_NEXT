@@ -4,9 +4,9 @@ src/libapp_lib.a(main.c.obj)  c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/ar
 src/libapp_lib.a(UserTask.cpp.obj)
                               src/libapp_lib.a(main.c.obj) (systemStart)
 src/libapp_lib.a(Communication.cpp.obj)
-                              src/libapp_lib.a(UserTask.cpp.obj) (CANcomm::init())
-src/libapp_lib.a(Interface.cpp.obj)
                               src/libapp_lib.a(UserTask.cpp.obj) (WS2812::init())
+src/libapp_lib.a(Interface.cpp.obj)
+                              src/libapp_lib.a(UserTask.cpp.obj) (CANcomm::init())
 src/libapp_lib.a(PowerManager.cpp.obj)
                               src/libapp_lib.a(UserTask.cpp.obj) (HRTIM::startTimer())
 src/libapp_lib.a(Utility.cpp.obj)
@@ -27,8 +27,6 @@ lib/cube/libcube_bsp.a(gpio.c.obj)
                               src/libapp_lib.a(main.c.obj) (MX_GPIO_Init)
 lib/cube/libcube_bsp.a(hrtim.c.obj)
                               src/libapp_lib.a(main.c.obj) (HRTIM_BindDutyDMABuffer)
-lib/cube/libcube_bsp.a(iwdg.c.obj)
-                              src/libapp_lib.a(main.c.obj) (MX_IWDG_Init)
 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
                               CMakeFiles/firmware.elf.dir/startup_stm32g474xx.s.obj (SystemInit)
 lib/cube/libcube_bsp.a(tim.c.obj)
@@ -55,8 +53,6 @@ lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
                               lib/cube/libcube_bsp.a(adc.c.obj) (HAL_GPIO_Init)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
                               lib/cube/libcube_bsp.a(hrtim.c.obj) (HAL_HRTIM_Init)
-lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
-                              lib/cube/libcube_bsp.a(iwdg.c.obj) (HAL_IWDG_Init)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
                               src/libapp_lib.a(main.c.obj) (HAL_PWREx_ControlVoltageScaling)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr.c.obj)
@@ -66,7 +62,7 @@ lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc_ex.c.obj)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
                               src/libapp_lib.a(main.c.obj) (HAL_RCC_OscConfig)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                              src/libapp_lib.a(Interface.cpp.obj) (HAL_TIMEx_PWMN_Start)
+                              src/libapp_lib.a(Communication.cpp.obj) (HAL_TIMEx_PWMN_Start)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
                               lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj) (TIM_DMAError)
 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
@@ -76,11 +72,11 @@ lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
                               lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj) (HAL_InitTick)
 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                              src/libapp_lib.a(Communication.cpp.obj) (RefereeUnit_FromRef)
+                              src/libapp_lib.a(Interface.cpp.obj) (RefereeUnit_FromRef)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
                               src/libapp_lib.a(PowerManager.cpp.obj) (logf)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
-                              src/libapp_lib.a(Communication.cpp.obj) (sqrtf)
+                              src/libapp_lib.a(Interface.cpp.obj) (sqrtf)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
                               c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o) (__ieee754_logf)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
@@ -112,7 +108,7 @@ c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../..
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
                               c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
-                              c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o) (memcpy)
+                              referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj) (memcpy)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
                               c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
@@ -170,72 +166,72 @@ Discarded input sections
  .text          0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
  .data          0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
  .bss           0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .text._ZN7CANcomm11getTxHeaderEt
-                0x00000000       0x20 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text._ZN7CANcomm11getTxHeaderEt
+ .ARM.extab.text._ZN6WS28126updateEv.part.0
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.exidx.text._ZN7CANcomm11getTxHeaderEt
+ .ARM.extab.text._ZN6WS28124initEv
+                0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
+ .text._ZN6WS28126updateEv
+                0x00000000       0x14 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN6WS28126updateEv
+                0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.exidx.text._ZN6WS28126updateEv
                 0x00000000        0x8 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text._ZN7CANcomm4initEv
+ .text._ZN6WS28125blinkEhhhh
+                0x00000000       0x20 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN6WS28125blinkEhhhh
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text._ZN7CANcomm10sendSCDataEv
+ .ARM.exidx.text._ZN6WS28125blinkEhhhh
+                0x00000000        0x8 src/libapp_lib.a(Communication.cpp.obj)
+ .text._ZN6WS28125blinkEhm
+                0x00000000       0x20 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN6WS28125blinkEhm
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text._ZN7CANcomm13rxDataHandlerERK6RxData
+ .ARM.exidx.text._ZN6WS28125blinkEhm
+                0x00000000        0x8 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN6Buzzer4initEv
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text.referee_handle_RobotStatus
+ .text._ZN6Buzzer4stopEv
+                0x00000000       0x10 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN6Buzzer4stopEv
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text.referee_handle_PowerHeatData
+ .ARM.exidx.text._ZN6Buzzer4stopEv
+                0x00000000        0x8 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN6Buzzer4playEtt
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text.FDCAN3_IT0_IRQHandler
+ .ARM.extab.text._ZN6Buzzer6updateEv
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.extab.text.startup._GLOBAL__sub_I_rxData
+ .ARM.extab.text._ZN9Interface17updateButtonStateEv
+                0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN9Interface20updateBuzzerSequenceEv
+                0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN9Interface8flashLEDEhmm
+                0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text._ZN9Interface10updateLEDsEv
+                0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
+ .ARM.extab.text.startup._GLOBAL__sub_I_interfaceStatus
                 0x00000000        0x0 src/libapp_lib.a(Communication.cpp.obj)
  .text          0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
  .data          0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
  .bss           0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6WS28126updateEv.part.0
-                0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6WS28124initEv
-                0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .text._ZN6WS28126updateEv
-                0x00000000       0x14 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6WS28126updateEv
-                0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.exidx.text._ZN6WS28126updateEv
-                0x00000000        0x8 src/libapp_lib.a(Interface.cpp.obj)
- .text._ZN6WS28125blinkEhhhh
+ .text._ZN7CANcomm11getTxHeaderEt
                 0x00000000       0x20 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6WS28125blinkEhhhh
+ .ARM.extab.text._ZN7CANcomm11getTxHeaderEt
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.exidx.text._ZN6WS28125blinkEhhhh
+ .ARM.exidx.text._ZN7CANcomm11getTxHeaderEt
                 0x00000000        0x8 src/libapp_lib.a(Interface.cpp.obj)
- .text._ZN6WS28125blinkEhm
-                0x00000000       0x20 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6WS28125blinkEhm
+ .ARM.extab.text._ZN7CANcomm4initEv
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.exidx.text._ZN6WS28125blinkEhm
-                0x00000000        0x8 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6Buzzer4initEv
+ .ARM.extab.text._ZN7CANcomm10sendSCDataEv
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .text._ZN6Buzzer4stopEv
-                0x00000000       0x10 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6Buzzer4stopEv
+ .ARM.extab.text._ZN7CANcomm13rxDataHandlerERK6RxData
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.exidx.text._ZN6Buzzer4stopEv
-                0x00000000        0x8 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6Buzzer4playEtt
+ .ARM.extab.text.referee_handle_RobotStatus
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN6Buzzer6updateEv
+ .ARM.extab.text.referee_handle_PowerHeatData
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN9Interface17updateButtonStateEv
+ .ARM.extab.text.FDCAN3_IT0_IRQHandler
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN9Interface20updateBuzzerSequenceEv
-                0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN9Interface8flashLEDEhmm
-                0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text._ZN9Interface10updateLEDsEv
-                0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
- .ARM.extab.text.startup._GLOBAL__sub_I_interfaceStatus
+ .ARM.extab.text.startup._GLOBAL__sub_I_rxData
                 0x00000000        0x0 src/libapp_lib.a(Interface.cpp.obj)
  .text          0x00000000        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
  .data          0x00000000        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
@@ -369,9 +365,6 @@ Discarded input sections
  .bss           0x00000000        0x0 lib/cube/libcube_bsp.a(hrtim.c.obj)
  .text.HAL_HRTIM_MspDeInit
                 0x00000000       0x38 lib/cube/libcube_bsp.a(hrtim.c.obj)
- .text          0x00000000        0x0 lib/cube/libcube_bsp.a(iwdg.c.obj)
- .data          0x00000000        0x0 lib/cube/libcube_bsp.a(iwdg.c.obj)
- .bss           0x00000000        0x0 lib/cube/libcube_bsp.a(iwdg.c.obj)
  .text          0x00000000        0x0 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
  .data          0x00000000        0x0 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
  .bss           0x00000000        0x0 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
@@ -929,11 +922,6 @@ Discarded input sections
                 0x00000000      0x128 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
  .rodata.CSWTCH.43
                 0x00000000       0x28 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
- .text          0x00000000        0x0 lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
- .data          0x00000000        0x0 lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
- .bss           0x00000000        0x0 lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
- .text.HAL_IWDG_Refresh
-                0x00000000        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
  .text          0x00000000        0x0 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
  .data          0x00000000        0x0 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
  .bss           0x00000000        0x0 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
@@ -1637,36 +1625,39 @@ Discarded input sections
  .text          0x00000000        0x0 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .data          0x00000000        0x0 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .bss           0x00000000        0x0 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
- .text.RefereeSender_Load_0x0301.part.0
-                0x00000000       0xec referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+ .text.RefereeSender_Load_0x0308.part.0
+                0x00000000       0xa4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Load_0x0307.part.0
-                0x00000000      0x118 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000      0x16c referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+ .text.RefereeSender_Load_0x0301.part.0
+                0x00000000      0x148 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.referee_handle_RobotStatus
                 0x00000000        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.referee_handle_PowerHeatData
                 0x00000000        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeReceiver_Reset
-                0x00000000      0x5a8 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Init
-                0x00000000       0x14 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000       0x18 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Reset
                 0x00000000       0x10 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.PacketSender_BuildFrame
                 0x00000000       0x54 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Flush
-                0x00000000       0xa4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000       0xa8 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Load_0x0301
                 0x00000000        0xc referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Load_0x0307
                 0x00000000        0xc referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Load_0x0308
-                0x00000000       0x90 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000        0xc referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Send_0x0301
-                0x00000000       0x98 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000       0x9c referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Send_0x0307
-                0x00000000       0x98 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000       0x9c referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeSender_Send_0x0308
-                0x00000000      0x110 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x00000000       0x9c referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+ .rodata        0x00000000        0x8 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text          0x00000000        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
  .data          0x00000000        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
  .bss           0x00000000        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
@@ -1915,7 +1906,7 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
                 0x08000000                g_pfnVectors
                 0x080001d8                . = ALIGN (0x4)
 
-.text           0x080001d8     0xd890
+.text           0x080001d8     0xd2d4
                 0x080001d8                . = ALIGN (0x4)
  *(.text)
  .text          0x080001d8       0x40 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -2088,133 +2079,134 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
                 0x08001448       0x90 src/libapp_lib.a(main.c.obj)
                 0x08001448                SystemClock_Config
  .text.startup.main
-                0x080014d8       0x64 src/libapp_lib.a(main.c.obj)
+                0x080014d8       0x60 src/libapp_lib.a(main.c.obj)
                 0x080014d8                main
  .text._Z12tickCallbackP19__TIM_HandleTypeDef
-                0x0800153c       0xec src/libapp_lib.a(UserTask.cpp.obj)
-                0x0800153c                tickCallback(__TIM_HandleTypeDef*)
+                0x08001538       0xec src/libapp_lib.a(UserTask.cpp.obj)
+                0x08001538                tickCallback(__TIM_HandleTypeDef*)
  .text._Z4initv
-                0x08001628       0x88 src/libapp_lib.a(UserTask.cpp.obj)
-                0x08001628                init()
+                0x08001624       0x88 src/libapp_lib.a(UserTask.cpp.obj)
+                0x08001624                init()
  .text.systemStart
-                0x080016b0       0x10 src/libapp_lib.a(UserTask.cpp.obj)
-                0x080016b0                systemStart
- .text._ZN7CANcomm4initEv
-                0x080016c0       0x84 src/libapp_lib.a(Communication.cpp.obj)
-                0x080016c0                CANcomm::init()
- .text._ZN7CANcomm10sendSCDataEv
-                0x08001744      0x1bc src/libapp_lib.a(Communication.cpp.obj)
-                0x08001744                CANcomm::sendSCData()
- .text._ZN7CANcomm13rxDataHandlerERK6RxData
-                0x08001900      0x1c4 src/libapp_lib.a(Communication.cpp.obj)
-                0x08001900                CANcomm::rxDataHandler(RxData const&)
- .text.referee_handle_RobotStatus
-                0x08001ac4        0xc src/libapp_lib.a(Communication.cpp.obj)
-                0x08001ac4                referee_handle_RobotStatus
- .text.referee_handle_PowerHeatData
-                0x08001ad0        0xc src/libapp_lib.a(Communication.cpp.obj)
-                0x08001ad0                referee_handle_PowerHeatData
- .text.FDCAN3_IT0_IRQHandler
-                0x08001adc       0xf0 src/libapp_lib.a(Communication.cpp.obj)
-                0x08001adc                FDCAN3_IT0_IRQHandler
- .text.startup._GLOBAL__sub_I_rxData
-                0x08001bcc       0x3c src/libapp_lib.a(Communication.cpp.obj)
+                0x080016ac       0x10 src/libapp_lib.a(UserTask.cpp.obj)
+                0x080016ac                systemStart
  .text._ZN6WS281232PWM_DMA_TransmitFinshed_CallbackEP19__TIM_HandleTypeDef
-                0x08001c08       0x20 src/libapp_lib.a(Interface.cpp.obj)
-                0x08001c08                WS2812::PWM_DMA_TransmitFinshed_Callback(__TIM_HandleTypeDef*)
+                0x080016bc       0x20 src/libapp_lib.a(Communication.cpp.obj)
+                0x080016bc                WS2812::PWM_DMA_TransmitFinshed_Callback(__TIM_HandleTypeDef*)
  .text._ZN6WS28126updateEv.part.0
-                0x08001c28       0x84 src/libapp_lib.a(Interface.cpp.obj)
+                0x080016dc       0x84 src/libapp_lib.a(Communication.cpp.obj)
  .text._ZN6WS28124initEv
-                0x08001cac       0x9c src/libapp_lib.a(Interface.cpp.obj)
-                0x08001cac                WS2812::init()
+                0x08001760       0x9c src/libapp_lib.a(Communication.cpp.obj)
+                0x08001760                WS2812::init()
  .text._ZN6Buzzer4initEv
-                0x08001d48       0x18 src/libapp_lib.a(Interface.cpp.obj)
-                0x08001d48                Buzzer::init()
+                0x080017fc       0x18 src/libapp_lib.a(Communication.cpp.obj)
+                0x080017fc                Buzzer::init()
  .text._ZN6Buzzer4playEtt
-                0x08001d60       0x3c src/libapp_lib.a(Interface.cpp.obj)
-                0x08001d60                Buzzer::play(unsigned short, unsigned short)
+                0x08001814       0x3c src/libapp_lib.a(Communication.cpp.obj)
+                0x08001814                Buzzer::play(unsigned short, unsigned short)
  .text._ZN6Buzzer6updateEv
-                0x08001d9c       0x24 src/libapp_lib.a(Interface.cpp.obj)
-                0x08001d9c                Buzzer::update()
+                0x08001850       0x24 src/libapp_lib.a(Communication.cpp.obj)
+                0x08001850                Buzzer::update()
  .text._ZN9Interface17updateButtonStateEv
-                0x08001dc0       0x90 src/libapp_lib.a(Interface.cpp.obj)
-                0x08001dc0                Interface::updateButtonState()
+                0x08001874       0x90 src/libapp_lib.a(Communication.cpp.obj)
+                0x08001874                Interface::updateButtonState()
  .text._ZN9Interface20updateBuzzerSequenceEv
-                0x08001e50      0x188 src/libapp_lib.a(Interface.cpp.obj)
-                0x08001e50                Interface::updateBuzzerSequence()
+                0x08001904      0x188 src/libapp_lib.a(Communication.cpp.obj)
+                0x08001904                Interface::updateBuzzerSequence()
  .text._ZN9Interface8flashLEDEhmm
-                0x08001fd8       0x64 src/libapp_lib.a(Interface.cpp.obj)
-                0x08001fd8                Interface::flashLED(unsigned char, unsigned long, unsigned long)
+                0x08001a8c       0x64 src/libapp_lib.a(Communication.cpp.obj)
+                0x08001a8c                Interface::flashLED(unsigned char, unsigned long, unsigned long)
  .text._ZN9Interface10updateLEDsEv
-                0x0800203c      0x26c src/libapp_lib.a(Interface.cpp.obj)
-                0x0800203c                Interface::updateLEDs()
+                0x08001af0      0x26c src/libapp_lib.a(Communication.cpp.obj)
+                0x08001af0                Interface::updateLEDs()
  .text.startup._GLOBAL__sub_I_interfaceStatus
-                0x080022a8       0x10 src/libapp_lib.a(Interface.cpp.obj)
+                0x08001d5c       0x10 src/libapp_lib.a(Communication.cpp.obj)
+ .text._ZN7CANcomm4initEv
+                0x08001d6c       0x84 src/libapp_lib.a(Interface.cpp.obj)
+                0x08001d6c                CANcomm::init()
+ .text._ZN7CANcomm10sendSCDataEv
+                0x08001df0      0x1bc src/libapp_lib.a(Interface.cpp.obj)
+                0x08001df0                CANcomm::sendSCData()
+ .text._ZN7CANcomm13rxDataHandlerERK6RxData
+                0x08001fac      0x1c4 src/libapp_lib.a(Interface.cpp.obj)
+                0x08001fac                CANcomm::rxDataHandler(RxData const&)
+ .text.referee_handle_RobotStatus
+                0x08002170        0xc src/libapp_lib.a(Interface.cpp.obj)
+                0x08002170                referee_handle_RobotStatus
+ .text.referee_handle_PowerHeatData
+                0x0800217c        0xc src/libapp_lib.a(Interface.cpp.obj)
+                0x0800217c                referee_handle_PowerHeatData
+ .text.FDCAN3_IT0_IRQHandler
+                0x08002188       0xf0 src/libapp_lib.a(Interface.cpp.obj)
+                0x08002188                FDCAN3_IT0_IRQHandler
+ .text.startup._GLOBAL__sub_I_rxData
+                0x08002278       0x3c src/libapp_lib.a(Interface.cpp.obj)
  .text._ZN5HRTIM10startTimerEv
-                0x080022b8       0x48 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080022b8                HRTIM::startTimer()
+                0x080022b4       0x48 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080022b4                HRTIM::startTimer()
  .text._ZN5HRTIM15disableOutputABEv
-                0x08002300       0x30 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002300                HRTIM::disableOutputAB()
+                0x080022fc       0x30 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080022fc                HRTIM::disableOutputAB()
  .text._ZN3ADC10initAnalogEv
-                0x08002330       0x38 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002330                ADC::initAnalog()
+                0x0800232c       0x38 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800232c                ADC::initAnalog()
  .text._ZN3ADC7initADCEv
-                0x08002368       0x58 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002368                ADC::initADC()
+                0x08002364       0x58 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x08002364                ADC::initADC()
  .text._ZN3ADC11updateADClfEv
-                0x080023c0       0x94 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080023c0                ADC::updateADClf()
+                0x080023bc       0x94 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080023bc                ADC::updateADClf()
  .text._ZN12PowerControl17powerOnOffControlEv
-                0x08002454       0xa8 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002454                PowerControl::powerOnOffControl()
+                0x08002450       0xa8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x08002450                PowerControl::powerOnOffControl()
  .text._ZN12PowerControl18updateRefereePowerEttRKm
-                0x080024fc       0xd4 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080024fc                PowerControl::updateRefereePower(unsigned short, unsigned short, unsigned long const&)
+                0x080024f8       0xd4 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080024f8                PowerControl::updateRefereePower(unsigned short, unsigned short, unsigned long const&)
  .text._ZN12PowerControl18checkRxDataTimeoutERKm
-                0x080025d0       0x80 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080025d0                PowerControl::checkRxDataTimeout(unsigned long const&)
+                0x080025cc       0x80 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080025cc                PowerControl::checkRxDataTimeout(unsigned long const&)
  .text._ZN10Protection14errorHandlerLFEv
-                0x08002650       0xf0 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002650                Protection::errorHandlerLF()
+                0x0800264c       0xf0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800264c                Protection::errorHandlerLF()
  .text._ZN10Protection15checkLowBatteryEv
-                0x08002740       0x98 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002740                Protection::checkLowBattery()
+                0x0800273c       0x98 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800273c                Protection::checkLowBattery()
  .text._ZN10Protection10configAWDGEv
-                0x080027d8       0x40 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080027d8                Protection::configAWDG()
+                0x080027d4       0x40 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080027d4                Protection::configAWDG()
  .text._ZN10Protection16checkHardwareUIDEv
-                0x08002818       0x58 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002818                Protection::checkHardwareUID()
+                0x08002814       0x58 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x08002814                Protection::checkHardwareUID()
  .text._ZN10Protection14autoClearErrorEv
-                0x08002870       0x50 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002870                Protection::autoClearError()
+                0x0800286c       0x50 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800286c                Protection::autoClearError()
  .text._ZN10Protection16manualClearErrorEv
-                0x080028c0       0x4c src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080028c0                Protection::manualClearError()
+                0x080028bc       0x4c src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080028bc                Protection::manualClearError()
  .text._ZN6CAPARR19getMaxPowerFeedbackEv
-                0x0800290c       0xb4 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x0800290c                CAPARR::getMaxPowerFeedback()
+                0x08002908       0xb4 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x08002908                CAPARR::getMaxPowerFeedback()
  .text._ZN6CAPARR16estimateCapacityERKm
-                0x080029c0      0x1a4 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x080029c0                CAPARR::estimateCapacity(unsigned long const&)
+                0x080029bc      0x1a4 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x080029bc                CAPARR::estimateCapacity(unsigned long const&)
  .text.HRTIM1_FLT_IRQHandler
-                0x08002b64      0x174 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x08002b64                HRTIM1_FLT_IRQHandler
+                0x08002b60      0x174 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x08002b60                HRTIM1_FLT_IRQHandler
  .text.startup._GLOBAL__sub_I_sysData
-                0x08002cd8       0xcc src/libapp_lib.a(PowerManager.cpp.obj)
+                0x08002cd4       0xcc src/libapp_lib.a(PowerManager.cpp.obj)
  .text._ZN15IncreasementPID12computeDeltaEff
-                0x08002da4       0x8c src/libapp_lib.a(Utility.cpp.obj)
-                0x08002da4                IncreasementPID::computeDelta(float, float)
+                0x08002da0       0x8c src/libapp_lib.a(Utility.cpp.obj)
+                0x08002da0                IncreasementPID::computeDelta(float, float)
  .text._ZN15IncreasementPID10resetErrorEv
-                0x08002e30        0xc src/libapp_lib.a(Utility.cpp.obj)
-                0x08002e30                IncreasementPID::resetError()
+                0x08002e2c        0xc src/libapp_lib.a(Utility.cpp.obj)
+                0x08002e2c                IncreasementPID::resetError()
  .text._ZN15IncreasementPID9getOutputEv
-                0x08002e3c        0x8 src/libapp_lib.a(Utility.cpp.obj)
-                0x08002e3c                IncreasementPID::getOutput()
+                0x08002e38        0x8 src/libapp_lib.a(Utility.cpp.obj)
+                0x08002e38                IncreasementPID::getOutput()
  .text.Error_Handler
-                0x08002e44        0x4 lib/cube/libcube_bsp.a(comm.c.obj)
-                0x08002e44                Error_Handler
+                0x08002e40        0x4 lib/cube/libcube_bsp.a(comm.c.obj)
+                0x08002e40                Error_Handler
+ *fill*         0x08002e44        0x4 
  .text.MX_ADC1_Init
                 0x08002e48      0x19c lib/cube/libcube_bsp.a(adc.c.obj)
                 0x08002e48                MX_ADC1_Init
@@ -2273,888 +2265,871 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
  .text.MX_HRTIM1_Init
                 0x08003ac0      0x9d4 lib/cube/libcube_bsp.a(hrtim.c.obj)
                 0x08003ac0                MX_HRTIM1_Init
- .text.MX_IWDG_Init
-                0x08004494       0x2c lib/cube/libcube_bsp.a(iwdg.c.obj)
-                0x08004494                MX_IWDG_Init
  .text.SystemInit
-                0x080044c0       0x14 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
-                0x080044c0                SystemInit
+                0x08004494       0x14 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
+                0x08004494                SystemInit
  .text.MX_TIM2_Init
-                0x080044d4       0x70 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x080044d4                MX_TIM2_Init
- *fill*         0x08004544        0x4 
+                0x080044a8       0x70 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x080044a8                MX_TIM2_Init
  .text.MX_TIM4_Init
-                0x08004548      0x190 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x08004548                MX_TIM4_Init
+                0x08004518      0x190 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x08004518                MX_TIM4_Init
  .text.MX_TIM16_Init
-                0x080046d8       0x34 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x080046d8                MX_TIM16_Init
+                0x080046a8       0x34 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x080046a8                MX_TIM16_Init
  .text.HAL_TIM_Base_MspInit
-                0x0800470c       0xb0 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x0800470c                HAL_TIM_Base_MspInit
+                0x080046dc       0xb0 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x080046dc                HAL_TIM_Base_MspInit
  .text.HAL_TIM_PWM_MspInit
-                0x080047bc       0x98 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x080047bc                HAL_TIM_PWM_MspInit
- *fill*         0x08004854        0x4 
+                0x0800478c       0x98 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x0800478c                HAL_TIM_PWM_MspInit
+ *fill*         0x08004824        0x4 
  .text.HAL_TIM_MspPostInit
-                0x08004858      0x11c lib/cube/libcube_bsp.a(tim.c.obj)
-                0x08004858                HAL_TIM_MspPostInit
- *fill*         0x08004974        0x4 
+                0x08004828      0x11c lib/cube/libcube_bsp.a(tim.c.obj)
+                0x08004828                HAL_TIM_MspPostInit
+ *fill*         0x08004944        0x4 
  .text.MX_TIM8_Init
-                0x08004978      0x108 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x08004978                MX_TIM8_Init
+                0x08004948      0x108 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x08004948                MX_TIM8_Init
  .text.MX_TIM17_Init
-                0x08004a80       0xe0 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x08004a80                MX_TIM17_Init
+                0x08004a50       0xe0 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x08004a50                MX_TIM17_Init
  .text.MX_USART3_UART_Init
-                0x08004b60       0x88 lib/cube/libcube_bsp.a(usart.c.obj)
-                0x08004b60                MX_USART3_UART_Init
+                0x08004b30       0x88 lib/cube/libcube_bsp.a(usart.c.obj)
+                0x08004b30                MX_USART3_UART_Init
  .text.HAL_UART_MspInit
-                0x08004be8       0x9c lib/cube/libcube_bsp.a(usart.c.obj)
-                0x08004be8                HAL_UART_MspInit
+                0x08004bb8       0x9c lib/cube/libcube_bsp.a(usart.c.obj)
+                0x08004bb8                HAL_UART_MspInit
  .text.HAL_ADCEx_Calibration_Start
-                0x08004c84       0x9c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
-                0x08004c84                HAL_ADCEx_Calibration_Start
+                0x08004c54       0x9c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
+                0x08004c54                HAL_ADCEx_Calibration_Start
  .text.HAL_ADCEx_MultiModeStart_DMA
-                0x08004d20      0x104 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
-                0x08004d20                HAL_ADCEx_MultiModeStart_DMA
+                0x08004cf0      0x104 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
+                0x08004cf0                HAL_ADCEx_MultiModeStart_DMA
  .text.HAL_ADCEx_MultiModeConfigChannel
-                0x08004e24      0x164 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
-                0x08004e24                HAL_ADCEx_MultiModeConfigChannel
+                0x08004df4      0x164 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
+                0x08004df4                HAL_ADCEx_MultiModeConfigChannel
  .text.HAL_ADC_Init
-                0x08004f88      0x24c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08004f88                HAL_ADC_Init
+                0x08004f58      0x24c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08004f58                HAL_ADC_Init
  .text.HAL_ADC_ConvCpltCallback
-                0x080051d4        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x080051d4                HAL_ADC_ConvCpltCallback
+                0x080051a4        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x080051a4                HAL_ADC_ConvCpltCallback
  .text.HAL_ADC_ConvHalfCpltCallback
-                0x080051d8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x080051d8                HAL_ADC_ConvHalfCpltCallback
+                0x080051a8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x080051a8                HAL_ADC_ConvHalfCpltCallback
  .text.ADC_DMAHalfConvCplt
-                0x080051dc        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x080051dc                ADC_DMAHalfConvCplt
+                0x080051ac        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x080051ac                ADC_DMAHalfConvCplt
  .text.HAL_ADC_ErrorCallback
-                0x080051e8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x080051e8                HAL_ADC_ErrorCallback
+                0x080051b8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x080051b8                HAL_ADC_ErrorCallback
  .text.ADC_DMAConvCplt
-                0x080051ec       0x6c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x080051ec                ADC_DMAConvCplt
+                0x080051bc       0x6c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x080051bc                ADC_DMAConvCplt
  .text.ADC_DMAError
-                0x08005258       0x1c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08005258                ADC_DMAError
+                0x08005228       0x1c lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005228                ADC_DMAError
  .text.HAL_ADC_ConfigChannel
-                0x08005274      0x534 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08005274                HAL_ADC_ConfigChannel
+                0x08005244      0x534 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005244                HAL_ADC_ConfigChannel
  .text.HAL_ADC_AnalogWDGConfig
-                0x080057a8      0x308 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x080057a8                HAL_ADC_AnalogWDGConfig
+                0x08005778      0x308 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005778                HAL_ADC_AnalogWDGConfig
  .text.ADC_Enable
-                0x08005ab0       0xe0 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08005ab0                ADC_Enable
+                0x08005a80       0xe0 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005a80                ADC_Enable
  .text.HAL_ADC_Start
-                0x08005b90      0x108 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08005b90                HAL_ADC_Start
+                0x08005b60      0x108 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005b60                HAL_ADC_Start
  .text.HAL_ADC_Start_DMA
-                0x08005c98      0x110 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08005c98                HAL_ADC_Start_DMA
+                0x08005c68      0x110 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005c68                HAL_ADC_Start_DMA
  .text.ADC_Disable
-                0x08005da8       0x74 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
-                0x08005da8                ADC_Disable
+                0x08005d78       0x74 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x08005d78                ADC_Disable
  .text.HAL_COMP_Init
-                0x08005e1c      0x2c4 lib/cube/libcube_bsp.a(stm32g4xx_hal_comp.c.obj)
-                0x08005e1c                HAL_COMP_Init
+                0x08005dec      0x2c4 lib/cube/libcube_bsp.a(stm32g4xx_hal_comp.c.obj)
+                0x08005dec                HAL_COMP_Init
  .text.HAL_COMP_Start
-                0x080060e0       0x58 lib/cube/libcube_bsp.a(stm32g4xx_hal_comp.c.obj)
-                0x080060e0                HAL_COMP_Start
+                0x080060b0       0x58 lib/cube/libcube_bsp.a(stm32g4xx_hal_comp.c.obj)
+                0x080060b0                HAL_COMP_Start
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08006138       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
-                0x08006138                HAL_NVIC_SetPriorityGrouping
+                0x08006108       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
+                0x08006108                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x0800615c       0x7c lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
-                0x0800615c                HAL_NVIC_SetPriority
+                0x0800612c       0x7c lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
+                0x0800612c                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x080061d8       0x1c lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
-                0x080061d8                HAL_NVIC_EnableIRQ
+                0x080061a8       0x1c lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
+                0x080061a8                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x080061f4       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
-                0x080061f4                HAL_SYSTICK_Config
+                0x080061c4       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
+                0x080061c4                HAL_SYSTICK_Config
  .text.HAL_DACEx_SawtoothWaveGenerate
-                0x08006228       0x60 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac_ex.c.obj)
-                0x08006228                HAL_DACEx_SawtoothWaveGenerate
+                0x080061f8       0x60 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac_ex.c.obj)
+                0x080061f8                HAL_DACEx_SawtoothWaveGenerate
  .text.HAL_DAC_Init
-                0x08006288       0x2c lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
-                0x08006288                HAL_DAC_Init
+                0x08006258       0x2c lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
+                0x08006258                HAL_DAC_Init
  .text.HAL_DAC_Start
-                0x080062b4       0x94 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
-                0x080062b4                HAL_DAC_Start
+                0x08006284       0x94 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
+                0x08006284                HAL_DAC_Start
  .text.HAL_DAC_ConfigChannel
-                0x08006348      0x1e0 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
-                0x08006348                HAL_DAC_ConfigChannel
+                0x08006318      0x1e0 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
+                0x08006318                HAL_DAC_ConfigChannel
  .text.HAL_DMA_Init
-                0x08006528      0x12c lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
-                0x08006528                HAL_DMA_Init
+                0x080064f8      0x12c lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
+                0x080064f8                HAL_DMA_Init
  .text.HAL_DMA_Start_IT
-                0x08006654       0xb4 lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
-                0x08006654                HAL_DMA_Start_IT
+                0x08006624       0xb4 lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
+                0x08006624                HAL_DMA_Start_IT
  .text.HAL_DMA_Abort_IT
-                0x08006708       0x7c lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
-                0x08006708                HAL_DMA_Abort_IT
+                0x080066d8       0x7c lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
+                0x080066d8                HAL_DMA_Abort_IT
  .text.HAL_FDCAN_TxEventFifoCallback
-                0x08006784        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006784                HAL_FDCAN_TxEventFifoCallback
+                0x08006754        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006754                HAL_FDCAN_TxEventFifoCallback
  .text.HAL_FDCAN_ErrorStatusCallback
-                0x08006788        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006788                HAL_FDCAN_ErrorStatusCallback
+                0x08006758        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006758                HAL_FDCAN_ErrorStatusCallback
  .text.HAL_FDCAN_RxFifo0Callback
-                0x0800678c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x0800678c                HAL_FDCAN_RxFifo0Callback
+                0x0800675c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x0800675c                HAL_FDCAN_RxFifo0Callback
  .text.HAL_FDCAN_RxFifo1Callback
-                0x08006790        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006790                HAL_FDCAN_RxFifo1Callback
+                0x08006760        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006760                HAL_FDCAN_RxFifo1Callback
  .text.HAL_FDCAN_TxBufferCompleteCallback
-                0x08006794        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006794                HAL_FDCAN_TxBufferCompleteCallback
+                0x08006764        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006764                HAL_FDCAN_TxBufferCompleteCallback
  .text.HAL_FDCAN_TxBufferAbortCallback
-                0x08006798        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006798                HAL_FDCAN_TxBufferAbortCallback
+                0x08006768        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006768                HAL_FDCAN_TxBufferAbortCallback
  .text.HAL_FDCAN_TxFifoEmptyCallback
-                0x0800679c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x0800679c                HAL_FDCAN_TxFifoEmptyCallback
+                0x0800676c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x0800676c                HAL_FDCAN_TxFifoEmptyCallback
  .text.HAL_FDCAN_TimestampWraparoundCallback
-                0x080067a0        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x080067a0                HAL_FDCAN_TimestampWraparoundCallback
+                0x08006770        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006770                HAL_FDCAN_TimestampWraparoundCallback
  .text.HAL_FDCAN_TimeoutOccurredCallback
-                0x080067a4        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x080067a4                HAL_FDCAN_TimeoutOccurredCallback
+                0x08006774        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006774                HAL_FDCAN_TimeoutOccurredCallback
  .text.HAL_FDCAN_HighPriorityMessageCallback
-                0x080067a8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x080067a8                HAL_FDCAN_HighPriorityMessageCallback
+                0x08006778        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006778                HAL_FDCAN_HighPriorityMessageCallback
  .text.HAL_FDCAN_ErrorCallback
-                0x080067ac        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x080067ac                HAL_FDCAN_ErrorCallback
+                0x0800677c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x0800677c                HAL_FDCAN_ErrorCallback
  .text.HAL_FDCAN_Init
-                0x080067b0      0x364 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x080067b0                HAL_FDCAN_Init
+                0x08006780      0x364 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006780                HAL_FDCAN_Init
  .text.HAL_FDCAN_ConfigFilter
-                0x08006b14       0x64 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006b14                HAL_FDCAN_ConfigFilter
+                0x08006ae4       0x64 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006ae4                HAL_FDCAN_ConfigFilter
  .text.HAL_FDCAN_Start
-                0x08006b78       0x30 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006b78                HAL_FDCAN_Start
+                0x08006b48       0x30 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006b48                HAL_FDCAN_Start
  .text.HAL_FDCAN_AddMessageToTxFifoQ
-                0x08006ba8       0xd0 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006ba8                HAL_FDCAN_AddMessageToTxFifoQ
+                0x08006b78       0xd0 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006b78                HAL_FDCAN_AddMessageToTxFifoQ
  .text.HAL_FDCAN_GetRxMessage
-                0x08006c78      0x144 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006c78                HAL_FDCAN_GetRxMessage
+                0x08006c48      0x144 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006c48                HAL_FDCAN_GetRxMessage
  .text.HAL_FDCAN_ActivateNotification
-                0x08006dbc       0xe8 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006dbc                HAL_FDCAN_ActivateNotification
+                0x08006d8c       0xe8 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006d8c                HAL_FDCAN_ActivateNotification
  .text.HAL_FDCAN_IRQHandler
-                0x08006ea4      0x184 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
-                0x08006ea4                HAL_FDCAN_IRQHandler
+                0x08006e74      0x184 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x08006e74                HAL_FDCAN_IRQHandler
  .text.HAL_GPIO_Init
-                0x08007028      0x1f0 lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
-                0x08007028                HAL_GPIO_Init
+                0x08006ff8      0x1f0 lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
+                0x08006ff8                HAL_GPIO_Init
  .text.HAL_GPIO_ReadPin
-                0x08007218        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
-                0x08007218                HAL_GPIO_ReadPin
+                0x080071e8        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
+                0x080071e8                HAL_GPIO_ReadPin
  .text.HAL_GPIO_WritePin
-                0x08007224        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
-                0x08007224                HAL_GPIO_WritePin
+                0x080071f4        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
+                0x080071f4                HAL_GPIO_WritePin
  .text.HAL_HRTIM_RegistersUpdateCallback
-                0x08007230        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007230                HAL_HRTIM_RegistersUpdateCallback
+                0x08007200        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007200                HAL_HRTIM_RegistersUpdateCallback
  .text.HRTIM_DMAMasterCplt
-                0x08007234       0x68 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007204       0x68 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
  .text.HRTIM_DMAError
-                0x0800729c        0x8 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800726c        0x8 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
  .text.HRTIM_DMATimerxCplt
-                0x080072a4      0x18c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007274      0x18c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
  .text.HAL_HRTIM_BurstDMATransferCallback
-                0x08007430        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007430                HAL_HRTIM_BurstDMATransferCallback
+                0x08007400        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007400                HAL_HRTIM_BurstDMATransferCallback
  .text.HAL_HRTIM_RepetitionEventCallback
-                0x08007434        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007434                HAL_HRTIM_RepetitionEventCallback
+                0x08007404        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007404                HAL_HRTIM_RepetitionEventCallback
  .text.HAL_HRTIM_Compare1EventCallback
-                0x08007438        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007438                HAL_HRTIM_Compare1EventCallback
+                0x08007408        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007408                HAL_HRTIM_Compare1EventCallback
  .text.HAL_HRTIM_Compare2EventCallback
-                0x0800743c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800743c                HAL_HRTIM_Compare2EventCallback
+                0x0800740c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800740c                HAL_HRTIM_Compare2EventCallback
  .text.HAL_HRTIM_Compare3EventCallback
-                0x08007440        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007440                HAL_HRTIM_Compare3EventCallback
+                0x08007410        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007410                HAL_HRTIM_Compare3EventCallback
  .text.HAL_HRTIM_Compare4EventCallback
-                0x08007444        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007444                HAL_HRTIM_Compare4EventCallback
+                0x08007414        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007414                HAL_HRTIM_Compare4EventCallback
  .text.HAL_HRTIM_Capture1EventCallback
-                0x08007448        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007448                HAL_HRTIM_Capture1EventCallback
+                0x08007418        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007418                HAL_HRTIM_Capture1EventCallback
  .text.HAL_HRTIM_Capture2EventCallback
-                0x0800744c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800744c                HAL_HRTIM_Capture2EventCallback
+                0x0800741c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800741c                HAL_HRTIM_Capture2EventCallback
  .text.HAL_HRTIM_DelayedProtectionCallback
-                0x08007450        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007450                HAL_HRTIM_DelayedProtectionCallback
+                0x08007420        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007420                HAL_HRTIM_DelayedProtectionCallback
  .text.HAL_HRTIM_CounterResetCallback
-                0x08007454        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007454                HAL_HRTIM_CounterResetCallback
+                0x08007424        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007424                HAL_HRTIM_CounterResetCallback
  .text.HAL_HRTIM_Output1SetCallback
-                0x08007458        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007458                HAL_HRTIM_Output1SetCallback
+                0x08007428        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007428                HAL_HRTIM_Output1SetCallback
  .text.HAL_HRTIM_Output1ResetCallback
-                0x0800745c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800745c                HAL_HRTIM_Output1ResetCallback
+                0x0800742c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800742c                HAL_HRTIM_Output1ResetCallback
  .text.HAL_HRTIM_Output2SetCallback
-                0x08007460        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007460                HAL_HRTIM_Output2SetCallback
+                0x08007430        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007430                HAL_HRTIM_Output2SetCallback
  .text.HAL_HRTIM_Output2ResetCallback
-                0x08007464        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007464                HAL_HRTIM_Output2ResetCallback
+                0x08007434        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007434                HAL_HRTIM_Output2ResetCallback
  .text.HAL_HRTIM_ErrorCallback
-                0x08007468        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007468                HAL_HRTIM_ErrorCallback
+                0x08007438        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007438                HAL_HRTIM_ErrorCallback
  .text.HAL_HRTIM_SynchronizationEventCallback
-                0x0800746c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800746c                HAL_HRTIM_SynchronizationEventCallback
+                0x0800743c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800743c                HAL_HRTIM_SynchronizationEventCallback
  .text.HAL_HRTIM_DLLCalibrationReadyCallback
-                0x08007470        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007470                HAL_HRTIM_DLLCalibrationReadyCallback
+                0x08007440        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007440                HAL_HRTIM_DLLCalibrationReadyCallback
  .text.HAL_HRTIM_BurstModePeriodCallback
-                0x08007474        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007474                HAL_HRTIM_BurstModePeriodCallback
+                0x08007444        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007444                HAL_HRTIM_BurstModePeriodCallback
  .text.HAL_HRTIM_Fault1Callback
-                0x08007478        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007478                HAL_HRTIM_Fault1Callback
+                0x08007448        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007448                HAL_HRTIM_Fault1Callback
  .text.HAL_HRTIM_Fault2Callback
-                0x0800747c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800747c                HAL_HRTIM_Fault2Callback
+                0x0800744c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800744c                HAL_HRTIM_Fault2Callback
  .text.HAL_HRTIM_Fault3Callback
-                0x08007480        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007480                HAL_HRTIM_Fault3Callback
+                0x08007450        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007450                HAL_HRTIM_Fault3Callback
  .text.HAL_HRTIM_Fault4Callback
-                0x08007484        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007484                HAL_HRTIM_Fault4Callback
+                0x08007454        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007454                HAL_HRTIM_Fault4Callback
  .text.HAL_HRTIM_Fault5Callback
-                0x08007488        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007488                HAL_HRTIM_Fault5Callback
+                0x08007458        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007458                HAL_HRTIM_Fault5Callback
  .text.HAL_HRTIM_Fault6Callback
-                0x0800748c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800748c                HAL_HRTIM_Fault6Callback
+                0x0800745c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800745c                HAL_HRTIM_Fault6Callback
  .text.HAL_HRTIM_SystemFaultCallback
-                0x08007490        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007490                HAL_HRTIM_SystemFaultCallback
+                0x08007460        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007460                HAL_HRTIM_SystemFaultCallback
  .text.HAL_HRTIM_Init
-                0x08007494      0x1e0 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007494                HAL_HRTIM_Init
+                0x08007464      0x1e0 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007464                HAL_HRTIM_Init
  .text.HAL_HRTIM_DLLCalibrationStart
-                0x08007674       0x70 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007674                HAL_HRTIM_DLLCalibrationStart
+                0x08007644       0x70 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007644                HAL_HRTIM_DLLCalibrationStart
  .text.HAL_HRTIM_PollForDLLCalibration
-                0x080076e4       0x48 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x080076e4                HAL_HRTIM_PollForDLLCalibration
+                0x080076b4       0x48 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x080076b4                HAL_HRTIM_PollForDLLCalibration
  .text.HAL_HRTIM_TimeBaseConfig
-                0x0800772c       0x78 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800772c                HAL_HRTIM_TimeBaseConfig
+                0x080076fc       0x78 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x080076fc                HAL_HRTIM_TimeBaseConfig
  .text.HAL_HRTIM_EventConfig
-                0x080077a4      0x290 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x080077a4                HAL_HRTIM_EventConfig
+                0x08007774      0x290 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007774                HAL_HRTIM_EventConfig
  .text.HAL_HRTIM_EventPrescalerConfig
-                0x08007a34       0x48 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007a34                HAL_HRTIM_EventPrescalerConfig
+                0x08007a04       0x48 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007a04                HAL_HRTIM_EventPrescalerConfig
  .text.HAL_HRTIM_FaultConfig
-                0x08007a7c      0x1f0 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007a7c                HAL_HRTIM_FaultConfig
+                0x08007a4c      0x1f0 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007a4c                HAL_HRTIM_FaultConfig
  .text.HAL_HRTIM_FaultPrescalerConfig
-                0x08007c6c       0x48 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007c6c                HAL_HRTIM_FaultPrescalerConfig
+                0x08007c3c       0x48 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007c3c                HAL_HRTIM_FaultPrescalerConfig
  .text.HAL_HRTIM_FaultBlankingConfigAndEnable
-                0x08007cb4      0x124 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007cb4                HAL_HRTIM_FaultBlankingConfigAndEnable
+                0x08007c84      0x124 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007c84                HAL_HRTIM_FaultBlankingConfigAndEnable
  .text.HAL_HRTIM_FaultCounterConfig
-                0x08007dd8      0x13c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007dd8                HAL_HRTIM_FaultCounterConfig
+                0x08007da8      0x13c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007da8                HAL_HRTIM_FaultCounterConfig
  .text.HAL_HRTIM_FaultModeCtl
-                0x08007f14       0xac lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007f14                HAL_HRTIM_FaultModeCtl
+                0x08007ee4       0xac lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007ee4                HAL_HRTIM_FaultModeCtl
  .text.HAL_HRTIM_ADCTriggerConfig
-                0x08007fc0      0x24c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08007fc0                HAL_HRTIM_ADCTriggerConfig
+                0x08007f90      0x24c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08007f90                HAL_HRTIM_ADCTriggerConfig
  .text.HAL_HRTIM_ADCPostScalerConfig
-                0x0800820c      0x198 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x0800820c                HAL_HRTIM_ADCPostScalerConfig
+                0x080081dc      0x198 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x080081dc                HAL_HRTIM_ADCPostScalerConfig
  .text.HAL_HRTIM_WaveformTimerConfig
-                0x080083a4      0x304 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x080083a4                HAL_HRTIM_WaveformTimerConfig
+                0x08008374      0x304 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008374                HAL_HRTIM_WaveformTimerConfig
  .text.HAL_HRTIM_WaveformTimerControl
-                0x080086a8       0xf8 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x080086a8                HAL_HRTIM_WaveformTimerControl
+                0x08008678       0xf8 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008678                HAL_HRTIM_WaveformTimerControl
  .text.HAL_HRTIM_TimerEventFilteringConfig
-                0x080087a0      0x1b4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x080087a0                HAL_HRTIM_TimerEventFilteringConfig
+                0x08008770      0x1b4 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008770                HAL_HRTIM_TimerEventFilteringConfig
  .text.HAL_HRTIM_DeadTimeConfig
-                0x08008954       0xa8 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008954                HAL_HRTIM_DeadTimeConfig
+                0x08008924       0xa8 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008924                HAL_HRTIM_DeadTimeConfig
  .text.HAL_HRTIM_WaveformCompareConfig
-                0x080089fc      0x178 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x080089fc                HAL_HRTIM_WaveformCompareConfig
+                0x080089cc      0x178 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x080089cc                HAL_HRTIM_WaveformCompareConfig
  .text.HAL_HRTIM_WaveformOutputConfig
-                0x08008b74      0x120 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008b74                HAL_HRTIM_WaveformOutputConfig
+                0x08008b44      0x120 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008b44                HAL_HRTIM_WaveformOutputConfig
  .text.HAL_HRTIM_WaveformOutputStart
-                0x08008c94       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008c94                HAL_HRTIM_WaveformOutputStart
+                0x08008c64       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008c64                HAL_HRTIM_WaveformOutputStart
  .text.HAL_HRTIM_WaveformOutputStop
-                0x08008cc8       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008cc8                HAL_HRTIM_WaveformOutputStop
+                0x08008c98       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008c98                HAL_HRTIM_WaveformOutputStop
  .text.HAL_HRTIM_WaveformCountStart
-                0x08008cfc       0x30 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008cfc                HAL_HRTIM_WaveformCountStart
+                0x08008ccc       0x30 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008ccc                HAL_HRTIM_WaveformCountStart
  .text.HAL_HRTIM_WaveformCountStart_DMA
-                0x08008d2c      0x144 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008d2c                HAL_HRTIM_WaveformCountStart_DMA
+                0x08008cfc      0x144 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008cfc                HAL_HRTIM_WaveformCountStart_DMA
  .text.HAL_HRTIM_IRQHandler
-                0x08008e70      0x390 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
-                0x08008e70                HAL_HRTIM_IRQHandler
- .text.HAL_IWDG_Init
-                0x08009200       0x58 lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
-                0x08009200                HAL_IWDG_Init
+                0x08008e40      0x390 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x08008e40                HAL_HRTIM_IRQHandler
  .text.HAL_PWREx_ControlVoltageScaling
-                0x08009258       0xfc lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
-                0x08009258                HAL_PWREx_ControlVoltageScaling
+                0x080091d0       0xfc lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
+                0x080091d0                HAL_PWREx_ControlVoltageScaling
  .text.HAL_RCCEx_PeriphCLKConfig
-                0x08009354      0x310 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc_ex.c.obj)
-                0x08009354                HAL_RCCEx_PeriphCLKConfig
+                0x080092cc      0x310 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc_ex.c.obj)
+                0x080092cc                HAL_RCCEx_PeriphCLKConfig
  .text.HAL_RCC_OscConfig
-                0x08009664      0x498 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
-                0x08009664                HAL_RCC_OscConfig
+                0x080095dc      0x498 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x080095dc                HAL_RCC_OscConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08009afc       0x70 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
-                0x08009afc                HAL_RCC_GetSysClockFreq
+                0x08009a74       0x70 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x08009a74                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_ClockConfig
-                0x08009b6c      0x224 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
-                0x08009b6c                HAL_RCC_ClockConfig
+                0x08009ae4      0x224 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x08009ae4                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetHCLKFreq
-                0x08009d90        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
-                0x08009d90                HAL_RCC_GetHCLKFreq
+                0x08009d08        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x08009d08                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x08009d9c       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
-                0x08009d9c                HAL_RCC_GetPCLK1Freq
+                0x08009d14       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x08009d14                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x08009dc0       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
-                0x08009dc0                HAL_RCC_GetPCLK2Freq
+                0x08009d38       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x08009d38                HAL_RCC_GetPCLK2Freq
  .text.HAL_TIMEx_PWMN_Start
-                0x08009de4       0xd8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x08009de4                HAL_TIMEx_PWMN_Start
+                0x08009d5c       0xd8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009d5c                HAL_TIMEx_PWMN_Start
  .text.HAL_TIMEx_MasterConfigSynchronization
-                0x08009ebc       0xb8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x08009ebc                HAL_TIMEx_MasterConfigSynchronization
+                0x08009e34       0xb8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009e34                HAL_TIMEx_MasterConfigSynchronization
  .text.HAL_TIMEx_ConfigBreakDeadTime
-                0x08009f74       0xa4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x08009f74                HAL_TIMEx_ConfigBreakDeadTime
+                0x08009eec       0xa4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009eec                HAL_TIMEx_ConfigBreakDeadTime
  .text.HAL_TIMEx_CommutCallback
-                0x0800a018        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a018                HAL_TIMEx_CommutCallback
+                0x08009f90        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009f90                HAL_TIMEx_CommutCallback
  .text.HAL_TIMEx_CommutHalfCpltCallback
-                0x0800a01c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a01c                HAL_TIMEx_CommutHalfCpltCallback
+                0x08009f94        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009f94                HAL_TIMEx_CommutHalfCpltCallback
  .text.HAL_TIMEx_BreakCallback
-                0x0800a020        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a020                HAL_TIMEx_BreakCallback
+                0x08009f98        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009f98                HAL_TIMEx_BreakCallback
  .text.HAL_TIMEx_Break2Callback
-                0x0800a024        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a024                HAL_TIMEx_Break2Callback
+                0x08009f9c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009f9c                HAL_TIMEx_Break2Callback
  .text.HAL_TIMEx_EncoderIndexCallback
-                0x0800a028        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a028                HAL_TIMEx_EncoderIndexCallback
+                0x08009fa0        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009fa0                HAL_TIMEx_EncoderIndexCallback
  .text.HAL_TIMEx_DirectionChangeCallback
-                0x0800a02c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a02c                HAL_TIMEx_DirectionChangeCallback
+                0x08009fa4        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009fa4                HAL_TIMEx_DirectionChangeCallback
  .text.HAL_TIMEx_IndexErrorCallback
-                0x0800a030        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a030                HAL_TIMEx_IndexErrorCallback
+                0x08009fa8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009fa8                HAL_TIMEx_IndexErrorCallback
  .text.HAL_TIMEx_TransitionErrorCallback
-                0x0800a034        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
-                0x0800a034                HAL_TIMEx_TransitionErrorCallback
+                0x08009fac        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x08009fac                HAL_TIMEx_TransitionErrorCallback
  .text.TIM_DMAError
-                0x0800a038       0x60 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a038                TIM_DMAError
+                0x08009fb0       0x60 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x08009fb0                TIM_DMAError
  .text.TIM_DMADelayPulseCplt
-                0x0800a098       0x70 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a010       0x70 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
  .text.TIM_DMADelayPulseHalfCplt
-                0x0800a108       0x40 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a108                TIM_DMADelayPulseHalfCplt
+                0x0800a080       0x40 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a080                TIM_DMADelayPulseHalfCplt
  .text.TIM_OC1_SetConfig
-                0x0800a148       0x80 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a0c0       0x80 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
  .text.TIM_OC3_SetConfig
-                0x0800a1c8       0xa0 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a140       0xa0 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
  .text.TIM_OC4_SetConfig
-                0x0800a268       0xa4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a1e0       0xa4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
  .text.HAL_TIM_PeriodElapsedCallback
-                0x0800a30c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a30c                HAL_TIM_PeriodElapsedCallback
+                0x0800a284        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a284                HAL_TIM_PeriodElapsedCallback
  .text.HAL_TIM_PeriodElapsedHalfCpltCallback
-                0x0800a310        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a310                HAL_TIM_PeriodElapsedHalfCpltCallback
+                0x0800a288        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a288                HAL_TIM_PeriodElapsedHalfCpltCallback
  .text.HAL_TIM_OC_DelayElapsedCallback
-                0x0800a314        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a314                HAL_TIM_OC_DelayElapsedCallback
+                0x0800a28c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a28c                HAL_TIM_OC_DelayElapsedCallback
  .text.HAL_TIM_IC_CaptureCallback
-                0x0800a318        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a318                HAL_TIM_IC_CaptureCallback
+                0x0800a290        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a290                HAL_TIM_IC_CaptureCallback
  .text.HAL_TIM_IC_CaptureHalfCpltCallback
-                0x0800a31c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a31c                HAL_TIM_IC_CaptureHalfCpltCallback
+                0x0800a294        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a294                HAL_TIM_IC_CaptureHalfCpltCallback
  .text.HAL_TIM_PWM_PulseFinishedCallback
-                0x0800a320        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a320                HAL_TIM_PWM_PulseFinishedCallback
+                0x0800a298        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a298                HAL_TIM_PWM_PulseFinishedCallback
  .text.HAL_TIM_PWM_PulseFinishedHalfCpltCallback
-                0x0800a324        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a324                HAL_TIM_PWM_PulseFinishedHalfCpltCallback
+                0x0800a29c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a29c                HAL_TIM_PWM_PulseFinishedHalfCpltCallback
  .text.HAL_TIM_TriggerCallback
-                0x0800a328        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a328                HAL_TIM_TriggerCallback
+                0x0800a2a0        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a2a0                HAL_TIM_TriggerCallback
  .text.HAL_TIM_TriggerHalfCpltCallback
-                0x0800a32c        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a32c                HAL_TIM_TriggerHalfCpltCallback
+                0x0800a2a4        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a2a4                HAL_TIM_TriggerHalfCpltCallback
  .text.HAL_TIM_ErrorCallback
-                0x0800a330        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a330                HAL_TIM_ErrorCallback
+                0x0800a2a8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a2a8                HAL_TIM_ErrorCallback
  .text.HAL_TIM_Base_Init
-                0x0800a334      0x1e8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a334                HAL_TIM_Base_Init
+                0x0800a2ac      0x1e8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a2ac                HAL_TIM_Base_Init
  .text.HAL_TIM_Base_Start
-                0x0800a51c       0x78 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a51c                HAL_TIM_Base_Start
+                0x0800a494       0x78 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a494                HAL_TIM_Base_Start
  .text.HAL_TIM_Base_Start_IT
-                0x0800a594       0x84 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a594                HAL_TIM_Base_Start_IT
+                0x0800a50c       0x84 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a50c                HAL_TIM_Base_Start_IT
  .text.HAL_TIM_PWM_Init
-                0x0800a618      0x1e8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a618                HAL_TIM_PWM_Init
+                0x0800a590      0x1e8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a590                HAL_TIM_PWM_Init
  .text.HAL_TIM_PWM_Start_DMA
-                0x0800a800      0x2d4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800a800                HAL_TIM_PWM_Start_DMA
+                0x0800a778      0x2d4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800a778                HAL_TIM_PWM_Start_DMA
  .text.HAL_TIM_PWM_Stop_DMA
-                0x0800aad4      0x128 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800aad4                HAL_TIM_PWM_Stop_DMA
+                0x0800aa4c      0x128 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800aa4c                HAL_TIM_PWM_Stop_DMA
  .text.HAL_TIM_ConfigClockSource
-                0x0800abfc      0x1c8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800abfc                HAL_TIM_ConfigClockSource
+                0x0800ab74      0x1c8 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800ab74                HAL_TIM_ConfigClockSource
  .text.HAL_TIM_RegisterCallback
-                0x0800adc4      0x188 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800adc4                HAL_TIM_RegisterCallback
+                0x0800ad3c      0x188 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800ad3c                HAL_TIM_RegisterCallback
  .text.TIM_OC2_SetConfig
-                0x0800af4c       0xa4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800af4c                TIM_OC2_SetConfig
+                0x0800aec4       0xa4 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800aec4                TIM_OC2_SetConfig
  .text.HAL_TIM_PWM_ConfigChannel
-                0x0800aff0      0x20c lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
-                0x0800aff0                HAL_TIM_PWM_ConfigChannel
+                0x0800af68      0x20c lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x0800af68                HAL_TIM_PWM_ConfigChannel
  .text.HAL_UARTEx_DisableFifoMode
-                0x0800b1fc       0x3c lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
-                0x0800b1fc                HAL_UARTEx_DisableFifoMode
+                0x0800b174       0x3c lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
+                0x0800b174                HAL_UARTEx_DisableFifoMode
  .text.HAL_UARTEx_SetTxFifoThreshold
-                0x0800b238       0x84 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
-                0x0800b238                HAL_UARTEx_SetTxFifoThreshold
+                0x0800b1b0       0x84 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
+                0x0800b1b0                HAL_UARTEx_SetTxFifoThreshold
  .text.HAL_UARTEx_SetRxFifoThreshold
-                0x0800b2bc       0x84 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
-                0x0800b2bc                HAL_UARTEx_SetRxFifoThreshold
+                0x0800b234       0x84 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
+                0x0800b234                HAL_UARTEx_SetRxFifoThreshold
  .text.UART_SetConfig
-                0x0800b340      0x318 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
-                0x0800b340                UART_SetConfig
+                0x0800b2b8      0x318 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+                0x0800b2b8                UART_SetConfig
  .text.UART_AdvFeatureConfig
-                0x0800b658       0xb0 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
-                0x0800b658                UART_AdvFeatureConfig
+                0x0800b5d0       0xb0 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+                0x0800b5d0                UART_AdvFeatureConfig
  .text.UART_CheckIdleState
-                0x0800b708      0x260 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
-                0x0800b708                UART_CheckIdleState
+                0x0800b680      0x260 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+                0x0800b680                UART_CheckIdleState
  .text.HAL_UART_Init
-                0x0800b968       0x68 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
-                0x0800b968                HAL_UART_Init
+                0x0800b8e0       0x68 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+                0x0800b8e0                HAL_UART_Init
  .text.HAL_MspInit
-                0x0800b9d0        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
-                0x0800b9d0                HAL_MspInit
+                0x0800b948        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x0800b948                HAL_MspInit
  .text.HAL_InitTick
-                0x0800b9d4       0x4c lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
-                0x0800b9d4                HAL_InitTick
+                0x0800b94c       0x4c lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x0800b94c                HAL_InitTick
  .text.HAL_Init
-                0x0800ba20       0x20 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
-                0x0800ba20                HAL_Init
+                0x0800b998       0x20 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x0800b998                HAL_Init
  .text.HAL_GetTick
-                0x0800ba40        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
-                0x0800ba40                HAL_GetTick
+                0x0800b9b8        0xc lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x0800b9b8                HAL_GetTick
  .text.HAL_Delay
-                0x0800ba4c       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
-                0x0800ba4c                HAL_Delay
+                0x0800b9c4       0x24 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x0800b9c4                HAL_Delay
  .text.RefereeUnit_FromRef
-                0x0800ba70       0x10 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba70                RefereeUnit_FromRef
+                0x0800b9e8       0x10 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800b9e8                RefereeUnit_FromRef
  .text.referee_handle_GameStatus
-                0x0800ba80        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba80                referee_handle_GameStatus
+                0x0800b9f8        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800b9f8                referee_handle_GameStatus
  .text.referee_handle_GameResult
-                0x0800ba84        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba84                referee_handle_GameResult
+                0x0800b9fc        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800b9fc                referee_handle_GameResult
  .text.referee_handle_GameRobotHP
-                0x0800ba88        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba88                referee_handle_GameRobotHP
+                0x0800ba00        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba00                referee_handle_GameRobotHP
  .text.referee_handle_EventData
-                0x0800ba8c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba8c                referee_handle_EventData
+                0x0800ba04        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba04                referee_handle_EventData
  .text.referee_handle_RefereeWarning
-                0x0800ba90        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba90                referee_handle_RefereeWarning
+                0x0800ba08        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba08                referee_handle_RefereeWarning
  .text.referee_handle_DartInfo
-                0x0800ba94        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba94                referee_handle_DartInfo
+                0x0800ba0c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba0c                referee_handle_DartInfo
  .text.referee_handle_RobotPos
-                0x0800ba98        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba98                referee_handle_RobotPos
+                0x0800ba10        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba10                referee_handle_RobotPos
  .text.referee_handle_Buff
-                0x0800ba9c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800ba9c                referee_handle_Buff
+                0x0800ba14        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba14                referee_handle_Buff
  .text.referee_handle_HurtData
-                0x0800baa0        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800baa0                referee_handle_HurtData
+                0x0800ba18        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba18                referee_handle_HurtData
  .text.referee_handle_ShootData
-                0x0800baa4        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800baa4                referee_handle_ShootData
+                0x0800ba1c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba1c                referee_handle_ShootData
  .text.referee_handle_Allowance
-                0x0800baa8        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800baa8                referee_handle_Allowance
+                0x0800ba20        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba20                referee_handle_Allowance
  .text.referee_handle_RFIDSratus
-                0x0800baac        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800baac                referee_handle_RFIDSratus
+                0x0800ba24        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba24                referee_handle_RFIDSratus
  .text.referee_handle_DartClientCmd
-                0x0800bab0        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bab0                referee_handle_DartClientCmd
+                0x0800ba28        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba28                referee_handle_DartClientCmd
  .text.referee_handle_GroundRobotPosition
-                0x0800bab4        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bab4                referee_handle_GroundRobotPosition
+                0x0800ba2c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba2c                referee_handle_GroundRobotPosition
  .text.referee_handle_MarkData
-                0x0800bab8        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bab8                referee_handle_MarkData
+                0x0800ba30        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba30                referee_handle_MarkData
  .text.referee_handle_SentryInfo
-                0x0800babc        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800babc                referee_handle_SentryInfo
+                0x0800ba34        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba34                referee_handle_SentryInfo
  .text.referee_handle_RadarInfo
-                0x0800bac0        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bac0                referee_handle_RadarInfo
+                0x0800ba38        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba38                referee_handle_RadarInfo
  .text.referee_handle_RobotInteractionData
-                0x0800bac4        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bac4                referee_handle_RobotInteractionData
+                0x0800ba3c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba3c                referee_handle_RobotInteractionData
  .text.referee_handle_MapCommand
-                0x0800bac8        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bac8                referee_handle_MapCommand
+                0x0800ba40        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba40                referee_handle_MapCommand
  .text.referee_handle_RemoteControl
-                0x0800bacc        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bacc                referee_handle_RemoteControl
+                0x0800ba44        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba44                referee_handle_RemoteControl
  .text.referee_handle_MapRobotData
-                0x0800bad0        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bad0                referee_handle_MapRobotData
+                0x0800ba48        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba48                referee_handle_MapRobotData
  .text.referee_handle_MapData
-                0x0800bad4        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bad4                referee_handle_MapData
+                0x0800ba4c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba4c                referee_handle_MapData
  .text.referee_handle_CustomInfo
-                0x0800bad8        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bad8                referee_handle_CustomInfo
+                0x0800ba50        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800ba50                referee_handle_CustomInfo
+ .text.rx_process_ready_buffer
+                0x0800ba54      0x954 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .text.RefereeReceiver_Init
-                0x0800badc      0x458 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800badc                RefereeReceiver_Init
+                0x0800c3a8      0x564 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800c3a8                RefereeReceiver_Init
  .text.RefereeReceiver_ProcessFrame
-                0x0800bf34        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bf34                RefereeReceiver_ProcessFrame
+                0x0800c90c        0x4 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800c90c                RefereeReceiver_ProcessFrame
  .text.RefereeReceiver_ProcessAllReady
-                0x0800bf38     0x1724 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
-                0x0800bf38                RefereeReceiver_ProcessAllReady
- .text.logf     0x0800d65c       0x60 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
-                0x0800d65c                logf
- .text.sqrtf    0x0800d6bc       0x44 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
-                0x0800d6bc                sqrtf
+                0x0800c910      0x790 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x0800c910                RefereeReceiver_ProcessAllReady
+ .text.logf     0x0800d0a0       0x60 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
+                0x0800d0a0                logf
+ .text.sqrtf    0x0800d100       0x44 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
+                0x0800d100                sqrtf
  .text.__ieee754_logf
-                0x0800d700      0x200 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
-                0x0800d700                __ieee754_logf
+                0x0800d144      0x200 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
+                0x0800d144                __ieee754_logf
  .text.__ieee754_sqrtf
-                0x0800d900        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
-                0x0800d900                __ieee754_sqrtf
- .text.nanf     0x0800d908        0xc c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_nan.o)
-                0x0800d908                nanf
- .text.abort    0x0800d914        0xe c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-abort.o)
-                0x0800d914                abort
- *fill*         0x0800d922        0x2 
- .text.__errno  0x0800d924        0xc c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-errno.o)
-                0x0800d924                __errno
+                0x0800d344        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
+                0x0800d344                __ieee754_sqrtf
+ .text.nanf     0x0800d34c        0xc c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_nan.o)
+                0x0800d34c                nanf
+ .text.abort    0x0800d358        0xe c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-abort.o)
+                0x0800d358                abort
+ *fill*         0x0800d366        0x2 
+ .text.__errno  0x0800d368        0xc c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-errno.o)
+                0x0800d368                __errno
  .text.__libc_init_array
-                0x0800d930       0x48 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
-                0x0800d930                __libc_init_array
- .text.memcpy   0x0800d978       0x1c c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
-                0x0800d978                memcpy
- .text.memset   0x0800d994       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
-                0x0800d994                memset
+                0x0800d374       0x48 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+                0x0800d374                __libc_init_array
+ .text.memcpy   0x0800d3bc       0x1c c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
+                0x0800d3bc                memcpy
+ .text.memset   0x0800d3d8       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+                0x0800d3d8                memset
  .text._raise_r
-                0x0800d9a4       0x50 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
-                0x0800d9a4                _raise_r
- .text.raise    0x0800d9f4       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
-                0x0800d9f4                raise
- .text._kill_r  0x0800da04       0x24 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signalr.o)
-                0x0800da04                _kill_r
+                0x0800d3e8       0x50 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
+                0x0800d3e8                _raise_r
+ .text.raise    0x0800d438       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
+                0x0800d438                raise
+ .text._kill_r  0x0800d448       0x24 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signalr.o)
+                0x0800d448                _kill_r
  .text._getpid_r
-                0x0800da28        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signalr.o)
-                0x0800da28                _getpid_r
- .text._getpid  0x0800da2c       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
-                0x0800da2c                _getpid
- .text._kill    0x0800da3c       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
-                0x0800da3c                _kill
- .text._exit    0x0800da4c        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
-                0x0800da4c                _exit
+                0x0800d46c        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signalr.o)
+                0x0800d46c                _getpid_r
+ .text._getpid  0x0800d470       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+                0x0800d470                _getpid
+ .text._kill    0x0800d480       0x10 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+                0x0800d480                _kill
+ .text._exit    0x0800d490        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+                0x0800d490                _exit
  *(.glue_7)
- .glue_7        0x0800da50        0x0 linker stubs
+ .glue_7        0x0800d494        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0800da50        0x0 linker stubs
+ .glue_7t       0x0800d494        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x0800da50        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x0800d494        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x0800da50        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800da50                _init
- .init          0x0800da54        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x0800d494        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800d494                _init
+ .init          0x0800d498        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x0800da5c        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800da5c                _fini
- .fini          0x0800da60        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x0800da68                . = ALIGN (0x4)
-                0x0800da68                _etext = .
+ .fini          0x0800d4a0        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800d4a0                _fini
+ .fini          0x0800d4a4        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0800d4ac                . = ALIGN (0x4)
+                0x0800d4ac                _etext = .
 
-.vfp11_veneer   0x0800da68        0x0
- .vfp11_veneer  0x0800da68        0x0 linker stubs
+.vfp11_veneer   0x0800d4ac        0x0
+ .vfp11_veneer  0x0800d4ac        0x0 linker stubs
 
-.v4_bx          0x0800da68        0x0
- .v4_bx         0x0800da68        0x0 linker stubs
+.v4_bx          0x0800d4ac        0x0
+ .v4_bx         0x0800d4ac        0x0 linker stubs
 
-.iplt           0x0800da68        0x0
- .iplt          0x0800da68        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x0800d4ac        0x0
+ .iplt          0x0800d4ac        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.code_in_ram    0x0800da68      0xaf8
- .code_in_ram   0x0800da68      0xaf8 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x0800da68                HRTIM::modeStateMachine()
-                0x0800dc8c                ADC::updateADCmf()
-                0x0800de60                PowerControl::setInductorCurrent()
-                0x0800dedc                PowerControl::updateMFLoop()
-                0x0800e1c0                Protection::checkShortCircuit()
-                0x0800e2c4                Protection::checkEfficiency()
-                0x0800e330                CAPARR::updateMaxCurrent()
-                0x0800e3ac                CAPARR::updateCurrentforEstimation()
-                0x0800e3ec                HRTIM1_Master_IRQHandler
-
-.rodata         0x0800e560      0x2a0
-                0x0800e560                . = ALIGN (0x4)
+.rodata         0x0800d4ac      0x2a0
+                0x0800d4ac                . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata._ZL13buzzerWS_OCPA
-                0x0800e560       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d4ac       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL13buzzerWS_OCPB
-                0x0800e59c       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d4e8       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL13buzzerWS_OCPR
-                0x0800e5d8       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d524       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL13buzzerWS_OVPA
-                0x0800e614       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d560       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL13buzzerWS_OVPB
-                0x0800e650       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d59c       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL13buzzerWS_SCPA
-                0x0800e68c       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d5d8       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL13buzzerWS_SCPB
-                0x0800e6c8       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d614       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL19buzzerWS_LowBattery
-                0x0800e704       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d650       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata._ZL22buzzerWS_Unrecoverable
-                0x0800e740       0x3c src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d68c       0x3c src/libapp_lib.a(Communication.cpp.obj)
  .rodata.AHBPrescTable
-                0x0800e77c       0x10 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
-                0x0800e77c                AHBPrescTable
+                0x0800d6c8       0x10 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
+                0x0800d6c8                AHBPrescTable
  .rodata.APBPrescTable
-                0x0800e78c        0x8 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
-                0x0800e78c                APBPrescTable
+                0x0800d6d8        0x8 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
+                0x0800d6d8                APBPrescTable
  .rodata.DLCtoBytes
-                0x0800e794       0x10 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x0800d6e0       0x10 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
  .rodata.TimerIdxToTimerId
-                0x0800e7a4       0x1c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x0800d6f0       0x1c lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
  .rodata.denominator.0
-                0x0800e7c0        0x8 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
+                0x0800d70c        0x8 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
  .rodata.numerator.1
-                0x0800e7c8        0x8 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
+                0x0800d714        0x8 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
  .rodata.CSWTCH.60
-                0x0800e7d0        0x3 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
- *fill*         0x0800e7d3        0x1 
+                0x0800d71c        0x3 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+ *fill*         0x0800d71f        0x1 
  .rodata.CSWTCH.61
-                0x0800e7d4        0xd lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
- *fill*         0x0800e7e1        0x3 
+                0x0800d720        0xd lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+ *fill*         0x0800d72d        0x3 
  .rodata.UARTPrescTable
-                0x0800e7e4       0x18 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
-                0x0800e7e4                UARTPrescTable
+                0x0800d730       0x18 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+                0x0800d730                UARTPrescTable
  .rodata.logf.str1.4
-                0x0800e7fc        0x1 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
-                0x0800e800                . = ALIGN (0x4)
- *fill*         0x0800e7fd        0x3 
+                0x0800d748        0x1 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
+                0x0800d74c                . = ALIGN (0x4)
+ *fill*         0x0800d749        0x3 
 
-.ARM.extab      0x0800e800       0x60
+.ARM.extab      0x0800d74c       0x60
  *(.ARM.extab* .gnu.linkonce.armextab.*)
  .ARM.extab.text.systemStart
-                0x0800e800        0xc src/libapp_lib.a(UserTask.cpp.obj)
+                0x0800d74c        0xc src/libapp_lib.a(UserTask.cpp.obj)
  .ARM.extab.text._ZN6WS281232PWM_DMA_TransmitFinshed_CallbackEP19__TIM_HandleTypeDef
-                0x0800e80c        0xc src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d758        0xc src/libapp_lib.a(Communication.cpp.obj)
  .ARM.extab.code_in_ram
-                0x0800e818       0x18 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d764       0x18 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.extab.text._ZN10Protection16checkHardwareUIDEv
-                0x0800e830        0xc src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d77c        0xc src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.extab.text.HRTIM1_FLT_IRQHandler
-                0x0800e83c        0xc src/libapp_lib.a(PowerManager.cpp.obj)
- .ARM.extab     0x0800e848       0x18 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                0x0800d788        0xc src/libapp_lib.a(PowerManager.cpp.obj)
+ .ARM.extab     0x0800d794       0x18 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
 
-.ARM            0x0800e860      0x1d0
-                0x0800e860                __exidx_start = .
+.ARM            0x0800d7ac      0x1d0
+                0x0800d7ac                __exidx_start = .
  *(.ARM.exidx*)
  .ARM.exidx.text._Z12tickCallbackP19__TIM_HandleTypeDef
-                0x0800e918        0x8 src/libapp_lib.a(UserTask.cpp.obj)
+                0x0800d864        0x8 src/libapp_lib.a(UserTask.cpp.obj)
  .ARM.exidx.text._Z4initv
-                0x0800e920        0x8 src/libapp_lib.a(UserTask.cpp.obj)
+                0x0800d86c        0x8 src/libapp_lib.a(UserTask.cpp.obj)
  .ARM.exidx.text.systemStart
-                0x0800e928        0x8 src/libapp_lib.a(UserTask.cpp.obj)
- .ARM.exidx.text._ZN7CANcomm4initEv
-                0x0800e930        0x8 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.exidx.text._ZN7CANcomm10sendSCDataEv
-                0x0800e938        0x8 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.exidx.text._ZN7CANcomm13rxDataHandlerERK6RxData
-                0x0800e940        0x8 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.exidx.text.referee_handle_RobotStatus
-                0x0800e948        0x8 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.exidx.text.referee_handle_PowerHeatData
-                0x0800e950        0x0 src/libapp_lib.a(Communication.cpp.obj)
-                                  0x8 (size before relaxing)
- .ARM.exidx.text.FDCAN3_IT0_IRQHandler
-                0x0800e950        0x8 src/libapp_lib.a(Communication.cpp.obj)
- .ARM.exidx.text.startup._GLOBAL__sub_I_rxData
-                0x0800e958        0x8 src/libapp_lib.a(Communication.cpp.obj)
+                0x0800d874        0x8 src/libapp_lib.a(UserTask.cpp.obj)
  .ARM.exidx.text._ZN6WS281232PWM_DMA_TransmitFinshed_CallbackEP19__TIM_HandleTypeDef
-                0x0800e960        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d87c        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN6WS28126updateEv.part.0
-                0x0800e968        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d884        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN6WS28124initEv
-                0x0800e970        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d88c        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN6Buzzer4initEv
-                0x0800e978        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d894        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN6Buzzer4playEtt
-                0x0800e980        0x0 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d89c        0x0 src/libapp_lib.a(Communication.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN6Buzzer6updateEv
-                0x0800e980        0x0 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d89c        0x0 src/libapp_lib.a(Communication.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN9Interface17updateButtonStateEv
-                0x0800e980        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d89c        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN9Interface20updateBuzzerSequenceEv
-                0x0800e988        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d8a4        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN9Interface8flashLEDEhmm
-                0x0800e990        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d8ac        0x8 src/libapp_lib.a(Communication.cpp.obj)
  .ARM.exidx.text._ZN9Interface10updateLEDsEv
-                0x0800e998        0x0 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d8b4        0x0 src/libapp_lib.a(Communication.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text.startup._GLOBAL__sub_I_interfaceStatus
-                0x0800e998        0x0 src/libapp_lib.a(Interface.cpp.obj)
+                0x0800d8b4        0x0 src/libapp_lib.a(Communication.cpp.obj)
                                   0x8 (size before relaxing)
+ .ARM.exidx.text._ZN7CANcomm4initEv
+                0x0800d8b4        0x8 src/libapp_lib.a(Interface.cpp.obj)
+ .ARM.exidx.text._ZN7CANcomm10sendSCDataEv
+                0x0800d8bc        0x8 src/libapp_lib.a(Interface.cpp.obj)
+ .ARM.exidx.text._ZN7CANcomm13rxDataHandlerERK6RxData
+                0x0800d8c4        0x8 src/libapp_lib.a(Interface.cpp.obj)
+ .ARM.exidx.text.referee_handle_RobotStatus
+                0x0800d8cc        0x8 src/libapp_lib.a(Interface.cpp.obj)
+ .ARM.exidx.text.referee_handle_PowerHeatData
+                0x0800d8d4        0x0 src/libapp_lib.a(Interface.cpp.obj)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.FDCAN3_IT0_IRQHandler
+                0x0800d8d4        0x8 src/libapp_lib.a(Interface.cpp.obj)
+ .ARM.exidx.text.startup._GLOBAL__sub_I_rxData
+                0x0800d8dc        0x8 src/libapp_lib.a(Interface.cpp.obj)
  .ARM.exidx.text._ZN5HRTIM10startTimerEv
-                0x0800e998        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d8e4        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN5HRTIM15disableOutputABEv
-                0x0800e9a0        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d8ec        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.code_in_ram
-                0x0800ea00       0x30 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d94c       0x30 src/libapp_lib.a(PowerManager.cpp.obj)
                                  0x48 (size before relaxing)
  .ARM.exidx.text._ZN3ADC10initAnalogEv
-                0x0800e9a0        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d8ec        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN3ADC7initADCEv
-                0x0800e9a0        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d8ec        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN3ADC11updateADClfEv
-                0x0800e9a8        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d8f4        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN12PowerControl17powerOnOffControlEv
-                0x0800e9b0        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d8fc        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN12PowerControl18updateRefereePowerEttRKm
-                0x0800e9b8        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d904        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN12PowerControl18checkRxDataTimeoutERKm
-                0x0800e9c0        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d90c        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN10Protection14errorHandlerLFEv
-                0x0800e9c0        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d90c        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN10Protection15checkLowBatteryEv
-                0x0800e9c8        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d914        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN10Protection10configAWDGEv
-                0x0800e9d0        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d91c        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN10Protection16checkHardwareUIDEv
-                0x0800e9d0        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d91c        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN10Protection14autoClearErrorEv
-                0x0800e9d8        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d924        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN10Protection16manualClearErrorEv
-                0x0800e9e0        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d92c        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN6CAPARR19getMaxPowerFeedbackEv
-                0x0800e9e8        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d934        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN6CAPARR16estimateCapacityERKm
-                0x0800e9f0        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d93c        0x0 src/libapp_lib.a(PowerManager.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text.HRTIM1_FLT_IRQHandler
-                0x0800e9f0        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d93c        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text.startup._GLOBAL__sub_I_sysData
-                0x0800e9f8        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d944        0x8 src/libapp_lib.a(PowerManager.cpp.obj)
  .ARM.exidx.text._ZN15IncreasementPID12computeDeltaEff
-                0x0800ea00        0x0 src/libapp_lib.a(Utility.cpp.obj)
+                0x0800d94c        0x0 src/libapp_lib.a(Utility.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN15IncreasementPID10resetErrorEv
-                0x0800ea00        0x0 src/libapp_lib.a(Utility.cpp.obj)
+                0x0800d94c        0x0 src/libapp_lib.a(Utility.cpp.obj)
                                   0x8 (size before relaxing)
  .ARM.exidx.text._ZN15IncreasementPID9getOutputEv
-                0x0800ea00        0x0 src/libapp_lib.a(Utility.cpp.obj)
+                0x0800d94c        0x0 src/libapp_lib.a(Utility.cpp.obj)
                                   0x8 (size before relaxing)
- .ARM.exidx     0x0800e860        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .ARM.exidx     0x0800e868       0x78 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx     0x0800d7ac        0x8 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .ARM.exidx     0x0800d7b4       0x78 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
                                  0xd8 (size before relaxing)
- .ARM.exidx     0x0800e8e0       0x38 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
-                0x0800ea30                __exidx_end = .
+ .ARM.exidx     0x0800d82c       0x38 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                0x0800d97c                __exidx_end = .
 
-.rel.dyn        0x0800ea30        0x0
- .rel.iplt      0x0800ea30        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x0800d97c        0x0
+ .rel.iplt      0x0800d97c        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.preinit_array  0x0800ea30        0x0
-                0x0800ea30                PROVIDE (__preinit_array_start = .)
+.preinit_array  0x0800d97c        0x0
+                0x0800d97c                PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x0800ea30                PROVIDE (__preinit_array_end = .)
+                0x0800d97c                PROVIDE (__preinit_array_end = .)
 
-.init_array     0x0800ea30       0x10
-                0x0800ea30                PROVIDE (__init_array_start = .)
+.init_array     0x0800d97c       0x10
+                0x0800d97c                PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x0800ea30        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
- .init_array    0x0800ea34        0x4 src/libapp_lib.a(Communication.cpp.obj)
- .init_array    0x0800ea38        0x4 src/libapp_lib.a(Interface.cpp.obj)
- .init_array    0x0800ea3c        0x4 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x0800ea40                PROVIDE (__init_array_end = .)
+ .init_array    0x0800d97c        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .init_array    0x0800d980        0x4 src/libapp_lib.a(Communication.cpp.obj)
+ .init_array    0x0800d984        0x4 src/libapp_lib.a(Interface.cpp.obj)
+ .init_array    0x0800d988        0x4 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x0800d98c                PROVIDE (__init_array_end = .)
 
-.fini_array     0x0800ea40        0x4
+.fini_array     0x0800d98c        0x4
                 [!provide]                PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x0800ea40        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x0800d98c        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                PROVIDE (__fini_array_end = .)
-                0x0800ea44                _sidata = LOADADDR (.data)
+                0x0800d990                _sidata = LOADADDR (.data)
 
-.data           0x20000000       0xc4 load address 0x0800ea44
+.data           0x20000000      0xb70 load address 0x0800d990
                 0x20000000                . = ALIGN (0x4)
                 0x20000000                _sdata = .
  *(.data)
  *(.data*)
  .data._ZN7CANcommL17refereePowerLimitE
-                0x20000000        0x2 src/libapp_lib.a(Communication.cpp.obj)
+                0x20000000        0x2 src/libapp_lib.a(Interface.cpp.obj)
  .data._ZN7CANcommL19refereeEnergyBufferE
-                0x20000002        0x2 src/libapp_lib.a(Communication.cpp.obj)
+                0x20000002        0x2 src/libapp_lib.a(Interface.cpp.obj)
  .data.capStatus
                 0x20000004       0x28 src/libapp_lib.a(PowerManager.cpp.obj)
                 0x20000004                capStatus
@@ -3174,148 +3149,159 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
                 0x20000060                _impure_ptr
  .data.impure_data
                 0x20000064       0x60 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
-                0x200000c4                . = ALIGN (0x4)
-                0x200000c4                _edata = .
+ *(.code_in_ram)
+ .code_in_ram   0x200000c4      0xa78 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x200000c4                HRTIM::modeStateMachine()
+                0x200002e8                ADC::updateADCmf()
+                0x200004bc                PowerControl::setInductorCurrent()
+                0x20000538                PowerControl::updateMFLoop()
+                0x2000079c                Protection::checkShortCircuit()
+                0x200008a0                Protection::checkEfficiency()
+                0x2000090c                CAPARR::updateMaxCurrent()
+                0x20000988                CAPARR::updateCurrentforEstimation()
+                0x200009c8                HRTIM1_Master_IRQHandler
+ *fill*         0x20000b3c        0x4 
+ .code_in_ram.__stub
+                0x20000b40       0x30 linker stubs
+                0x20000b70                . = ALIGN (0x4)
+                0x20000b70                _edata = .
 
-.igot.plt       0x200000c4        0x0 load address 0x0800eb08
- .igot.plt      0x200000c4        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x200000c4                . = ALIGN (0x4)
+.igot.plt       0x20000b70        0x0 load address 0x0800e500
+ .igot.plt      0x20000b70        0x0 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x20000b70                . = ALIGN (0x4)
 
-.bss            0x200000c4     0x112c load address 0x0800eb08
-                0x200000c4                _sbss = .
-                0x200000c4                __bss_start__ = _sbss
+.bss            0x20000b70     0x1170 load address 0x0800e500
+                0x20000b70                _sbss = .
+                0x20000b70                __bss_start__ = _sbss
  *(.bss)
- .bss           0x200000c4       0x1c c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .bss           0x20000b70       0x1c c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.bss*)
  .bss.timerE_Duty_DMA_Buffer
-                0x200000e0       0x10 src/libapp_lib.a(main.c.obj)
-                0x200000e0                timerE_Duty_DMA_Buffer
+                0x20000b8c       0x10 src/libapp_lib.a(main.c.obj)
+                0x20000b8c                timerE_Duty_DMA_Buffer
  .bss.test_gpio_state
-                0x200000f0        0x1 src/libapp_lib.a(UserTask.cpp.obj)
-                0x200000f0                test_gpio_state
- *fill*         0x200000f1        0x3 
- .bss._ZN7CANcommL11referee_ctxE
-                0x200000f4      0x204 src/libapp_lib.a(Communication.cpp.obj)
- .bss._ZN7CANcommL11txHeaderNewE
-                0x200002f8       0x24 src/libapp_lib.a(Communication.cpp.obj)
- .bss._ZN7CANcommL18upperSetPowerLimitE
-                0x2000031c        0x1 src/libapp_lib.a(Communication.cpp.obj)
- .bss._ZN7CANcommL20upperSetEnergyBufferE
-                0x2000031d        0x1 src/libapp_lib.a(Communication.cpp.obj)
- *fill*         0x2000031e        0x2 
- .bss._ZN7CANcommL8rxHeaderE
-                0x20000320       0x28 src/libapp_lib.a(Communication.cpp.obj)
- .bss._ZN7CANcommL8txHeaderE
-                0x20000348       0x24 src/libapp_lib.a(Communication.cpp.obj)
- .bss._ZZN7CANcomm10sendSCDataEvE5count
-                0x2000036c        0x4 src/libapp_lib.a(Communication.cpp.obj)
- .bss.rxData    0x20000370        0x8 src/libapp_lib.a(Communication.cpp.obj)
-                0x20000370                rxData
- .bss.rxData1   0x20000378        0x8 src/libapp_lib.a(Communication.cpp.obj)
-                0x20000378                rxData1
- .bss.txData    0x20000380        0x8 src/libapp_lib.a(Communication.cpp.obj)
-                0x20000380                txData
- .bss.txDataNew
-                0x20000388        0x8 src/libapp_lib.a(Communication.cpp.obj)
-                0x20000388                txDataNew
+                0x20000b9c        0x1 src/libapp_lib.a(UserTask.cpp.obj)
+                0x20000b9c                test_gpio_state
+ *fill*         0x20000b9d        0x3 
  .bss._ZN6Buzzer8stopTimeE
-                0x20000390        0x4 src/libapp_lib.a(Interface.cpp.obj)
-                0x20000390                Buzzer::stopTime
+                0x20000ba0        0x4 src/libapp_lib.a(Communication.cpp.obj)
+                0x20000ba0                Buzzer::stopTime
  .bss._ZN6WS2812L10CCRDMABuffE
-                0x20000394      0x184 src/libapp_lib.a(Interface.cpp.obj)
+                0x20000ba4      0x184 src/libapp_lib.a(Communication.cpp.obj)
  .bss._ZN6WS2812L13ws2812_isInitE
-                0x20000518        0x4 src/libapp_lib.a(Interface.cpp.obj)
+                0x20000d28        0x4 src/libapp_lib.a(Communication.cpp.obj)
  .bss._ZN6WS2812L9rgbStatusE
-                0x2000051c        0xe src/libapp_lib.a(Interface.cpp.obj)
- *fill*         0x2000052a        0x2 
+                0x20000d2c        0xe src/libapp_lib.a(Communication.cpp.obj)
+ *fill*         0x20000d3a        0x2 
  .bss._ZN9InterfaceL11flashStatesE
-                0x2000052c       0x40 src/libapp_lib.a(Interface.cpp.obj)
+                0x20000d3c       0x40 src/libapp_lib.a(Communication.cpp.obj)
  .bss.interfaceStatus
-                0x2000056c       0x42 src/libapp_lib.a(Interface.cpp.obj)
-                0x2000056c                interfaceStatus
- *fill*         0x200005ae        0x2 
- .bss._ZZN12PowerControl12updateMFLoopEvE12feed_forward
-                0x200005b0        0x4 src/libapp_lib.a(PowerManager.cpp.obj)
- .bss.adcData   0x200005b4       0xb0 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x200005b4                adcData
- .bss.ctrlData  0x20000664       0x38 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x20000664                ctrlData
+                0x20000d7c       0x42 src/libapp_lib.a(Communication.cpp.obj)
+                0x20000d7c                interfaceStatus
+ *fill*         0x20000dbe        0x2 
+ .bss._ZN7CANcommL11referee_ctxE
+                0x20000dc0      0x25c src/libapp_lib.a(Interface.cpp.obj)
+ .bss._ZN7CANcommL11txHeaderNewE
+                0x2000101c       0x24 src/libapp_lib.a(Interface.cpp.obj)
+ .bss._ZN7CANcommL18upperSetPowerLimitE
+                0x20001040        0x1 src/libapp_lib.a(Interface.cpp.obj)
+ .bss._ZN7CANcommL20upperSetEnergyBufferE
+                0x20001041        0x1 src/libapp_lib.a(Interface.cpp.obj)
+ *fill*         0x20001042        0x2 
+ .bss._ZN7CANcommL8rxHeaderE
+                0x20001044       0x28 src/libapp_lib.a(Interface.cpp.obj)
+ .bss._ZN7CANcommL8txHeaderE
+                0x2000106c       0x24 src/libapp_lib.a(Interface.cpp.obj)
+ .bss._ZZN7CANcomm10sendSCDataEvE5count
+                0x20001090        0x4 src/libapp_lib.a(Interface.cpp.obj)
+ .bss.rxData    0x20001094        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x20001094                rxData
+ .bss.rxData1   0x2000109c        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x2000109c                rxData1
+ .bss.txData    0x200010a4        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x200010a4                txData
+ .bss.txDataNew
+                0x200010ac        0x8 src/libapp_lib.a(Interface.cpp.obj)
+                0x200010ac                txDataNew
+ .bss.adcData   0x200010b4       0xb0 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x200010b4                adcData
+ .bss.ctrlData  0x20001164       0x38 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x20001164                ctrlData
  .bss.errorData
-                0x2000069c       0x1c src/libapp_lib.a(PowerManager.cpp.obj)
-                0x2000069c                errorData
- .bss.mfLoop    0x200006b8       0x58 src/libapp_lib.a(PowerManager.cpp.obj)
-                0x200006b8                mfLoop
- .bss.sysData   0x20000710       0x1c src/libapp_lib.a(PowerManager.cpp.obj)
-                0x20000710                sysData
+                0x2000119c       0x1c src/libapp_lib.a(PowerManager.cpp.obj)
+                0x2000119c                errorData
+ .bss.mfLoop    0x200011b8       0x58 src/libapp_lib.a(PowerManager.cpp.obj)
+                0x200011b8                mfLoop
+ .bss.sysData   0x20001210       0x1c src/libapp_lib.a(PowerManager.cpp.obj)
+                0x20001210                sysData
  .bss.HAL_RCC_ADC12_CLK_ENABLED
-                0x2000072c        0x4 lib/cube/libcube_bsp.a(adc.c.obj)
- .bss.hadc1     0x20000730       0x6c lib/cube/libcube_bsp.a(adc.c.obj)
-                0x20000730                hadc1
- .bss.hadc2     0x2000079c       0x6c lib/cube/libcube_bsp.a(adc.c.obj)
-                0x2000079c                hadc2
- .bss.hadc4     0x20000808       0x6c lib/cube/libcube_bsp.a(adc.c.obj)
-                0x20000808                hadc4
+                0x2000122c        0x4 lib/cube/libcube_bsp.a(adc.c.obj)
+ .bss.hadc1     0x20001230       0x6c lib/cube/libcube_bsp.a(adc.c.obj)
+                0x20001230                hadc1
+ .bss.hadc2     0x2000129c       0x6c lib/cube/libcube_bsp.a(adc.c.obj)
+                0x2000129c                hadc2
+ .bss.hadc4     0x20001308       0x6c lib/cube/libcube_bsp.a(adc.c.obj)
+                0x20001308                hadc4
  .bss.hdma_adc1
-                0x20000874       0x60 lib/cube/libcube_bsp.a(adc.c.obj)
-                0x20000874                hdma_adc1
+                0x20001374       0x60 lib/cube/libcube_bsp.a(adc.c.obj)
+                0x20001374                hdma_adc1
  .bss.hdma_adc4
-                0x200008d4       0x60 lib/cube/libcube_bsp.a(adc.c.obj)
-                0x200008d4                hdma_adc4
- .bss.hcomp2    0x20000934       0x24 lib/cube/libcube_bsp.a(comp.c.obj)
-                0x20000934                hcomp2
- .bss.hcomp4    0x20000958       0x24 lib/cube/libcube_bsp.a(comp.c.obj)
-                0x20000958                hcomp4
- .bss.hcomp5    0x2000097c       0x24 lib/cube/libcube_bsp.a(comp.c.obj)
-                0x2000097c                hcomp5
- .bss.hdac1     0x200009a0       0x14 lib/cube/libcube_bsp.a(dac.c.obj)
-                0x200009a0                hdac1
- .bss.hfdcan3   0x200009b4       0x98 lib/cube/libcube_bsp.a(fdcan.c.obj)
-                0x200009b4                hfdcan3
+                0x200013d4       0x60 lib/cube/libcube_bsp.a(adc.c.obj)
+                0x200013d4                hdma_adc4
+ .bss.hcomp2    0x20001434       0x24 lib/cube/libcube_bsp.a(comp.c.obj)
+                0x20001434                hcomp2
+ .bss.hcomp4    0x20001458       0x24 lib/cube/libcube_bsp.a(comp.c.obj)
+                0x20001458                hcomp4
+ .bss.hcomp5    0x2000147c       0x24 lib/cube/libcube_bsp.a(comp.c.obj)
+                0x2000147c                hcomp5
+ .bss.hdac1     0x200014a0       0x14 lib/cube/libcube_bsp.a(dac.c.obj)
+                0x200014a0                hdac1
+ .bss.hfdcan3   0x200014b4       0x98 lib/cube/libcube_bsp.a(fdcan.c.obj)
+                0x200014b4                hfdcan3
  .bss.hdma_hrtim1_e
-                0x20000a4c       0x60 lib/cube/libcube_bsp.a(hrtim.c.obj)
-                0x20000a4c                hdma_hrtim1_e
- .bss.hhrtim1   0x20000aac      0x16c lib/cube/libcube_bsp.a(hrtim.c.obj)
-                0x20000aac                hhrtim1
+                0x2000154c       0x60 lib/cube/libcube_bsp.a(hrtim.c.obj)
+                0x2000154c                hdma_hrtim1_e
+ .bss.hhrtim1   0x200015ac      0x16c lib/cube/libcube_bsp.a(hrtim.c.obj)
+                0x200015ac                hhrtim1
  .bss.timerE_Duty_DMA_Buffer
-                0x20000c18        0x4 lib/cube/libcube_bsp.a(hrtim.c.obj)
- .bss.hiwdg     0x20000c1c       0x10 lib/cube/libcube_bsp.a(iwdg.c.obj)
-                0x20000c1c                hiwdg
+                0x20001718        0x4 lib/cube/libcube_bsp.a(hrtim.c.obj)
  .bss.hdma_tim4_ch2
-                0x20000c2c       0x60 lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20000c2c                hdma_tim4_ch2
- .bss.htim16    0x20000c8c       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20000c8c                htim16
- .bss.htim17    0x20000d58       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20000d58                htim17
- .bss.htim2     0x20000e24       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20000e24                htim2
- .bss.htim4     0x20000ef0       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20000ef0                htim4
- .bss.htim6     0x20000fbc       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20000fbc                htim6
- .bss.htim8     0x20001088       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
-                0x20001088                htim8
- .bss.huart3    0x20001154       0x94 lib/cube/libcube_bsp.a(usart.c.obj)
-                0x20001154                huart3
- .bss.uwTick    0x200011e8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
-                0x200011e8                uwTick
- .bss.errno     0x200011ec        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
-                0x200011ec                errno
+                0x2000171c       0x60 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x2000171c                hdma_tim4_ch2
+ .bss.htim16    0x2000177c       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
+                0x2000177c                htim16
+ .bss.htim17    0x20001848       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
+                0x20001848                htim17
+ .bss.htim2     0x20001914       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
+                0x20001914                htim2
+ .bss.htim4     0x200019e0       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
+                0x200019e0                htim4
+ .bss.htim6     0x20001aac       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
+                0x20001aac                htim6
+ .bss.htim8     0x20001b78       0xcc lib/cube/libcube_bsp.a(tim.c.obj)
+                0x20001b78                htim8
+ .bss.huart3    0x20001c44       0x94 lib/cube/libcube_bsp.a(usart.c.obj)
+                0x20001c44                huart3
+ .bss.uwTick    0x20001cd8        0x4 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x20001cd8                uwTick
+ .bss.errno     0x20001cdc        0x4 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+                0x20001cdc                errno
  *(COMMON)
-                0x200011f0                . = ALIGN (0x4)
-                0x200011f0                _ebss = .
-                0x200011f0                __bss_end__ = _ebss
+                0x20001ce0                . = ALIGN (0x4)
+                0x20001ce0                _ebss = .
+                0x20001ce0                __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x200011f0      0x600 load address 0x0800eb08
-                0x200011f0                . = ALIGN (0x8)
-                0x200011f0                PROVIDE (end = .)
+                0x20001ce0      0x600 load address 0x0800e500
+                0x20001ce0                . = ALIGN (0x8)
+ *fill*         0x20001ce0        0x0 
+                0x20001ce0                PROVIDE (end = .)
                 [!provide]                PROVIDE (_end = .)
-                0x200013f0                . = (. + _Min_Heap_Size)
- *fill*         0x200011f0      0x200 
-                0x200017f0                . = (. + _Min_Stack_Size)
- *fill*         0x200013f0      0x400 
-                0x200017f0                . = ALIGN (0x8)
+                0x20001ee0                . = (. + _Min_Heap_Size)
+ *fill*         0x20001ce0      0x200 
+                0x200022e0                . = (. + _Min_Stack_Size)
+ *fill*         0x20001ee0      0x400 
+                0x200022e0                . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -3364,101 +3350,97 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
  .ARM.attributes
                 0x00000317       0x34 lib/cube/libcube_bsp.a(hrtim.c.obj)
  .ARM.attributes
-                0x0000034b       0x34 lib/cube/libcube_bsp.a(iwdg.c.obj)
+                0x0000034b       0x34 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
  .ARM.attributes
-                0x0000037f       0x34 lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
+                0x0000037f       0x34 lib/cube/libcube_bsp.a(tim.c.obj)
  .ARM.attributes
-                0x000003b3       0x34 lib/cube/libcube_bsp.a(tim.c.obj)
+                0x000003b3       0x34 lib/cube/libcube_bsp.a(usart.c.obj)
  .ARM.attributes
-                0x000003e7       0x34 lib/cube/libcube_bsp.a(usart.c.obj)
+                0x000003e7       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
  .ARM.attributes
-                0x0000041b       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc_ex.c.obj)
+                0x0000041b       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
  .ARM.attributes
-                0x0000044f       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_adc.c.obj)
+                0x0000044f       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_comp.c.obj)
  .ARM.attributes
-                0x00000483       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_comp.c.obj)
+                0x00000483       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
  .ARM.attributes
-                0x000004b7       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_cortex.c.obj)
+                0x000004b7       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac_ex.c.obj)
  .ARM.attributes
-                0x000004eb       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac_ex.c.obj)
+                0x000004eb       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
  .ARM.attributes
-                0x0000051f       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_dac.c.obj)
+                0x0000051f       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
  .ARM.attributes
-                0x00000553       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_dma.c.obj)
+                0x00000553       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
  .ARM.attributes
-                0x00000587       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
+                0x00000587       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
  .ARM.attributes
-                0x000005bb       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
+                0x000005bb       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
  .ARM.attributes
-                0x000005ef       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
+                0x000005ef       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
  .ARM.attributes
-                0x00000623       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
+                0x00000623       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc_ex.c.obj)
  .ARM.attributes
-                0x00000657       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
+                0x00000657       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
  .ARM.attributes
-                0x0000068b       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc_ex.c.obj)
+                0x0000068b       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
  .ARM.attributes
-                0x000006bf       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)
+                0x000006bf       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
  .ARM.attributes
-                0x000006f3       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim_ex.c.obj)
+                0x000006f3       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
  .ARM.attributes
-                0x00000727       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_tim.c.obj)
+                0x00000727       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
  .ARM.attributes
-                0x0000075b       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart_ex.c.obj)
+                0x0000075b       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
  .ARM.attributes
-                0x0000078f       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal_uart.c.obj)
+                0x0000078f       0x34 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
  .ARM.attributes
-                0x000007c3       0x34 lib/cube/libcube_bsp.a(stm32g4xx_hal.c.obj)
+                0x000007c3       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
  .ARM.attributes
-                0x000007f7       0x34 referee/libreferee_unit_sdk.a(referee_unit_sdk.c.obj)
+                0x000007f7       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
  .ARM.attributes
-                0x0000082b       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_log.o)
+                0x0000082b       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
  .ARM.attributes
-                0x0000085f       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-wf_sqrt.o)
+                0x0000085f       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
  .ARM.attributes
-                0x00000893       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_log.o)
+                0x00000893       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_nan.o)
  .ARM.attributes
-                0x000008c7       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-ef_sqrt.o)
+                0x000008c7       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
  .ARM.attributes
-                0x000008fb       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a(lib_a-sf_nan.o)
+                0x000008e5       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
  .ARM.attributes
-                0x0000092f       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x00000919       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
  .ARM.attributes
-                0x0000094d       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0000094d       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
  .ARM.attributes
-                0x00000981       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x0000096b       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
  .ARM.attributes
-                0x000009b5       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+                0x0000099f       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x000009d3       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                0x000009bd       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-abort.o)
  .ARM.attributes
-                0x00000a07       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                0x000009f1       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-errno.o)
  .ARM.attributes
-                0x00000a25       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-abort.o)
+                0x00000a25       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
  .ARM.attributes
-                0x00000a59       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-errno.o)
+                0x00000a59       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
  .ARM.attributes
-                0x00000a8d       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+                0x00000a8d       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
  .ARM.attributes
-                0x00000ac1       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+                0x00000ac1       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
  .ARM.attributes
-                0x00000af5       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memcpy-stub.o)
+                0x00000af5       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
  .ARM.attributes
-                0x00000b29       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+                0x00000b29       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signalr.o)
  .ARM.attributes
-                0x00000b5d       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signal.o)
+                0x00000b5d       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
  .ARM.attributes
-                0x00000b91       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-signalr.o)
+                0x00000b91       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
  .ARM.attributes
-                0x00000bc5       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-reent.o)
+                0x00000bc5       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
  .ARM.attributes
-                0x00000bf9       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+                0x00000bf9       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
  .ARM.attributes
-                0x00000c2d       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
- .ARM.attributes
-                0x00000c61       0x34 c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
- .ARM.attributes
-                0x00000c95       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x00000c2d       0x1e c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
 
 .comment        0x00000000       0x49
  .comment       0x00000000       0x49 src/libapp_lib.a(main.c.obj)
@@ -3476,7 +3458,6 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(fdcan.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(gpio.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(hrtim.c.obj)
- .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(iwdg.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(system_stm32g4xx.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(tim.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(usart.c.obj)
@@ -3490,7 +3471,6 @@ LOAD c:/progra~2/gnuarm~1/102021~1.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_fdcan.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_gpio.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_hrtim.c.obj)
- .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_iwdg.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_pwr_ex.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc_ex.c.obj)
  .comment       0x00000049       0x4a lib/cube/libcube_bsp.a(stm32g4xx_hal_rcc.c.obj)

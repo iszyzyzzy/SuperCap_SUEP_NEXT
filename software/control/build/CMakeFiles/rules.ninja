@@ -109,7 +109,7 @@ rule CXX_STATIC_LIBRARY_LINKER__app_lib_Fastest
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\new\software\control -BD:\code\rm\supercap\new\software\control\build
+  command = C:\msys64\mingw64\bin\cmake.exe --regenerate-during-build -SD:\code\rm\supercap\新建文件夹\new\software\control -BD:\code\rm\supercap\新建文件夹\new\software\control\build
   description = Re-running CMake...
   generator = 1
 

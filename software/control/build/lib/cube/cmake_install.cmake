@@ -1,4 +1,4 @@
-# Install script for directory: D:/code/rm/supercap/new/software/control/lib/cube
+# Install script for directory: D:/code/rm/supercap/新建文件夹/new/software/control/lib/cube
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -40,6 +40,6 @@ endif()
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/code/rm/supercap/new/software/control/build/lib/cube/install_local_manifest.txt"
+  file(WRITE "D:/code/rm/supercap/新建文件夹/new/software/control/build/lib/cube/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

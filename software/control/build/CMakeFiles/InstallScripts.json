@@ -1,10 +1,10 @@
 {
 	"InstallScripts" : 
 	[
-		"D:/code/rm/supercap/new/software/control/build/cmake_install.cmake",
-		"D:/code/rm/supercap/new/software/control/build/lib/cube/cmake_install.cmake",
-		"D:/code/rm/supercap/new/software/control/build/referee/cmake_install.cmake",
-		"D:/code/rm/supercap/new/software/control/build/src/cmake_install.cmake"
+		"D:/code/rm/supercap/\u65b0\u5efa\u6587\u4ef6\u5939/new/software/control/build/cmake_install.cmake",
+		"D:/code/rm/supercap/\u65b0\u5efa\u6587\u4ef6\u5939/new/software/control/build/lib/cube/cmake_install.cmake",
+		"D:/code/rm/supercap/\u65b0\u5efa\u6587\u4ef6\u5939/new/software/control/build/referee/cmake_install.cmake",
+		"D:/code/rm/supercap/\u65b0\u5efa\u6587\u4ef6\u5939/new/software/control/build/src/cmake_install.cmake"
 	],
 	"Parallel" : false
 }
