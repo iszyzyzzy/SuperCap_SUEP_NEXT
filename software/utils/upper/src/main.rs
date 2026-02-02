@@ -20,7 +20,7 @@ use iced_plot::{
 };
 use peak_can::bus::UsbBus;
 use peak_can::socket::{Baudrate, CanFrame, MessageType, usb::UsbCanSocket, RecvCan, SendCan};
-use tracing::{error, warn};
+use tracing::{error, warn, info, debug};
 
 const SARASA_BYTES: &[u8] = include_bytes!("../SarasaMonoSC-Regular.ttf");
 const UI_FONT: Font = Font::with_name("SarasaMonoSC-Regular");
@@ -60,7 +60,7 @@ impl Default for Flags {
     fn default() -> Self {
         Self {
             source: SourceKind::Slcan,
-            slcan_port: "COM3".to_string(),
+            slcan_port: "".to_string(),
             slcan_baud: 115200,
             can_bitrate: 1_000_000,
             pcan_channel: "usb1".to_string(),
@@ -170,6 +170,8 @@ struct App {
     config_pcan_channel: String,
     config_udp_bind: String,
     fps: f64,
+    last_tick_instant: Instant,
+    mspt: f64,
     connected: bool,
     slcan_ports: Vec<String>,
 }
@@ -279,7 +281,6 @@ impl App {
 
     fn refresh_slcan_ports(&mut self) {
         self.slcan_ports = scan_slcan_ports();
-        ensure_port_present(&mut self.slcan_ports, &self.config_slcan_port);
     }
 
     fn connect(&mut self) {
@@ -319,23 +320,23 @@ fn boot() -> (App, Task<Message>) {
     tracing_subscriber::fmt().with_target(false).init();
 
     let flags = Flags::default();
-    let (sample_tx, sample_rx) = crossbeam_channel::unbounded();
-    let (log_tx, log_rx) = crossbeam_channel::unbounded();
+    let (_, sample_rx) = crossbeam_channel::unbounded();
+    let (_, log_rx) = crossbeam_channel::unbounded();
 
     let send_enabled = Arc::new(AtomicBool::new(flags.send_enabled));
     let control = Arc::new(Mutex::new(ControlCommand::default()));
     let control_snapshot = control.lock().unwrap().clone();
 
-    let thread_running = start_data_threads(
-        flags.clone(),
-        sample_tx,
-        log_tx,
-        Arc::clone(&send_enabled),
-        Arc::clone(&control),
-    );
+    // let thread_running = start_data_threads(
+    //     flags.clone(),
+    //     sample_tx,
+    //     log_tx,
+    //     Arc::clone(&send_enabled),
+    //     Arc::clone(&control),
+    // );
+    let thread_running = Arc::new(AtomicBool::new(false));
 
-    let mut slcan_ports = scan_slcan_ports();
-    ensure_port_present(&mut slcan_ports, &flags.slcan_port);
+    let slcan_ports = scan_slcan_ports();
 
     let start = Instant::now();
     let samples = VecDeque::new();
@@ -382,7 +383,9 @@ fn boot() -> (App, Task<Message>) {
         config_pcan_channel: flags.pcan_channel,
         config_udp_bind: flags.udp_bind,
         fps: 0.0,
-        connected: true,
+        last_tick_instant: Instant::now(),
+        mspt: 0.0,
+        connected: false,
         slcan_ports,
     };
 
@@ -425,8 +428,15 @@ fn update(app: &mut App, message: Message) -> Task<Message> {
                     app.clear_queued_at = None;
                 }
             }
-            let frame_time = now.duration_since(t).as_secs_f64();
-            app.fps = 0.9 * app.fps + 0.1 * (1.0 / frame_time);
+            let tick_time = now.duration_since(t).as_secs_f64();
+            let frame_time = now.duration_since(app.last_tick_instant).as_secs_f64();
+            
+            // 只在合理范围内更新 fps/mspt，避免异常值（期望 50ms，允许 10ms-500ms）
+            if frame_time >= 0.01 && frame_time <= 0.5 {
+                app.fps = 0.9 * app.fps + 0.1 * (1.0 / frame_time);
+                app.mspt = 0.9 * app.mspt + 0.1 * (tick_time * 1000.0);
+            }
+            app.last_tick_instant = now;
         }
         Message::PowerPlot(msg) => {
             app.power_plot.update(msg);
@@ -534,7 +544,7 @@ fn update(app: &mut App, message: Message) -> Task<Message> {
 fn view(app: &App) -> Element<'_, Message> {
     let header = text("超级电容监控").size(28).font(UI_FONT);
 
-    let fps = text(format!("FPS: {:.1}", app.fps)).font(UI_FONT);
+    let fps = text(format!("FPS: {:.1}, MSPT: {:.2}", app.fps, app.mspt)).font(UI_FONT);
 
     let status = if let Some(sample) = &app.latest {
         column![
@@ -654,7 +664,11 @@ fn view(app: &App) -> Element<'_, Message> {
                 text("SLCAN 端口").font(UI_FONT),
                 pick_list(
                     app.slcan_ports.clone(),
-                    Some(app.config_slcan_port.clone()),
+                    if app.slcan_ports.contains(&app.config_slcan_port) {
+                        Some(app.config_slcan_port.clone())
+                    } else {
+                        None
+                    },
                     Message::SlcanPortChanged,
                 )
                 .placeholder("选择串口"),
@@ -766,7 +780,7 @@ fn view(app: &App) -> Element<'_, Message> {
 fn main() -> iced::Result {
     iced::application(boot, update, view)
         .title("超级电容监控")
-        .subscription(|_| iced::time::every(Duration::from_millis(50)).map(Message::Tick))
+        .subscription(|_| iced::time::every(Duration::from_millis(1000 / 20)).map(Message::Tick))
     .default_font(UI_FONT)
         .run()
 }
@@ -1007,7 +1021,7 @@ fn parse_feedback_new(start: Instant, last: Instant, data: &[u8]) -> Option<Feed
         limit_source: limit_source_text.to_string(),
     };
 
-    Some(FeedbackSample {
+    let res = FeedbackSample {
         ts: start.elapsed().as_secs_f64(),
         time_diff: last.elapsed().as_secs_f64(),
         chassis_power,
@@ -1015,7 +1029,10 @@ fn parse_feedback_new(start: Instant, last: Instant, data: &[u8]) -> Option<Feed
         power_limit,
         cap_energy,
         status: status_info,
-    })
+    };
+    debug!("解析反馈帧: {:?}", res);
+
+    Some(res)
 }
 
 fn slcan_thread(
@@ -1038,12 +1055,14 @@ fn slcan_thread(
         }
     };
 
+    info!("串口已打开: {}", flags.slcan_port);
     log_event(&log_tx, format!("串口已打开: {}", flags.slcan_port));
 
     if let Some(cmd) = slcan_bitrate_cmd(flags.can_bitrate) {
         let _ = port.write_all(cmd.as_bytes());
         let _ = port.write_all(b"\r");
         let _ = port.write_all(b"O\r");
+        info!("设置 CAN 比特率 {}", flags.can_bitrate);
         log_event(&log_tx, format!("设置 CAN 比特率 {}", flags.can_bitrate));
     } else {
         warn!("不支持的 SLCAN 比特率: {}", flags.can_bitrate);
@@ -1053,10 +1072,10 @@ fn slcan_thread(
     let start = Instant::now();
     let mut buf = Vec::<u8>::new();
     let mut last_send = Instant::now();
+    let mut last_read = Instant::now();
     let mut temp = [0u8; 256];
 
     loop {
-        let mut last_read = Instant::now();
         if !running.load(Ordering::Relaxed) {
             break;
         }
@@ -1073,6 +1092,7 @@ fn slcan_thread(
 
         match port.read(&mut temp) {
             Ok(n) if n > 0 => {
+                debug!("串口读取 {} 字节", n);
                 buf.extend_from_slice(&temp[..n]);
                 while let Some(pos) = buf.iter().position(|&b| b == b'\r') {
                     let line = buf.drain(..=pos).collect::<Vec<_>>();
@@ -1090,7 +1110,7 @@ fn slcan_thread(
             Err(err) if err.kind() == std::io::ErrorKind::TimedOut => {}
             Err(err) => {
                 warn!("串口读取失败: {err:?}");
-                thread::sleep(Duration::from_millis(100));
+                thread::sleep(Duration::from_millis(50));
             }
         }
     }
@@ -1107,6 +1127,7 @@ fn pcan_thread(
     let bus = match parse_usb_bus(&flags.pcan_channel) {
         Some(bus) => bus,
         None => {
+            warn!("PCAN 通道参数无效: {}", flags.pcan_channel);
             log_event(&log_tx, "PCAN 通道参数无效");
             return;
         }
@@ -1122,6 +1143,7 @@ fn pcan_thread(
         }
     };
 
+    info!("PCAN 已打开: {}", flags.pcan_channel);
     log_event(&log_tx, format!("PCAN 已打开: {}", flags.pcan_channel));
 
     let start = Instant::now();
@@ -1155,7 +1177,7 @@ fn pcan_thread(
                 }
             }
             Err(_) => {
-                thread::sleep(Duration::from_millis(5));
+                thread::sleep(Duration::from_millis(1));
             }
         }
     }
@@ -1176,6 +1198,7 @@ fn udp_thread(
         }
     };
     let _ = socket.set_read_timeout(Some(Duration::from_millis(100)));
+    info!("UDP 已监听: {}", flags.udp_bind);
     log_event(&log_tx, format!("UDP 已监听: {}", flags.udp_bind));
 
     let start = Instant::now();
@@ -1326,11 +1349,4 @@ fn scan_slcan_ports() -> Vec<String> {
     }
 }
 
-fn ensure_port_present(list: &mut Vec<String>, value: &str) {
-    if value.is_empty() {
-        return;
-    }
-    if !list.iter().any(|p| p == value) {
-        list.push(value.to_string());
-    }
-}
+
