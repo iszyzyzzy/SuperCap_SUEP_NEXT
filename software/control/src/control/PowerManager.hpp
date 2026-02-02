@@ -81,6 +81,7 @@ struct ADCData
     float tempData[7];
 #endif    
     uint32_t rawData4[ADC4_BUFFER_SIZE];                //ADC4 原始数据，用于NTC和辅助电源监测
+    /// 所有电流数据均以“广义流向电容”为正
     float iA = 0.0f, iB = 0.0f, iR = 0.0f, iCap;   //电流
     float vA = 0.0f, vB = 0.0f, vCap = 0.0f;              //电压
     float iChassis = 0.0f;              //电容电流，电压

@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "software/communication"
+		},
+		{
+			"path": "software/control"
+		},
+		{
+			"path": "software/sdk/referee"
+		},
+		{
+			"path": "software/sdk/supercap"
+		},
+		{
+			"path": "software/utils/upper"
+		}
+	],
+	"settings": {}
+}

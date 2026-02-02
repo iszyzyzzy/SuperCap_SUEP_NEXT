@@ -4,14 +4,14 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-chrono = "0.4"
-iced = { version = "0.12", features = ["tokio", "debug"] }
-plotters = "0.3"
-plotters-iced = "0.10"
-peak-can = { version = "0.2", optional = true }
-serialport = "4.3"
-
-[features]
-pcan = ["peak-can"]
-
-default = ["pcan"]
+anyhow = "1.0.100"
+chrono = "0.4.43"
+crossbeam-channel = "0.5.15"
+csv = "1.4.0"
+iced = {version = "0.14.0", features = ["tokio"]}
+iced_plot = "0.2"
+log = "0.4.29"
+peak-can = "0.2.0"
+serialport = "4.8.1"
+tracing = "0.1.41"
+tracing-subscriber = "0.3.20"
