@@ -1,4 +1,4 @@
-.PHONY: setup build clean
+.PHONY: setup build clean time-build time-all
 
 ifeq ($(OS),Windows_NT)
 	SHELL := pwsh
@@ -8,7 +8,7 @@ else
 endif
 
 build:
-	cmake --build build
+	cmake -E time cmake --build build
 
 setup:
 	cmake -B build -DCMAKE_BUILD_TYPE=Fastest

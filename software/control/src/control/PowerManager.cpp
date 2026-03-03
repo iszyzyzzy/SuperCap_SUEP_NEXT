@@ -33,6 +33,9 @@ void stopTimer() {
 }
 
 bool enableOutputAB() {
+#ifdef NO_OUTPUT
+    return false;
+#else
     if (!psData.timerEnabled || !psData.allowEnableOutput) return false;
     HAL_HRTIM_WaveformOutputStart(&hhrtim1,
                                   HRTIM_OUTPUT_TA1 + HRTIM_OUTPUT_TA2);
@@ -41,9 +44,14 @@ bool enableOutputAB() {
     psData.outputABEnabled = 1;
     Buzzer::play(1250, 200);
     return true;
+#endif
 }
 
 bool enableOutputE(float dutyE) {
+#ifdef NO_OUTPUT
+    (void)dutyE;
+    return false;
+#else
     if (!psData.timerEnabled) //
         return false;
     __HAL_HRTIM_SETCOMPARE(&hhrtim1, HRTIM_TIMERINDEX_TIMER_E,
@@ -53,6 +61,7 @@ bool enableOutputE(float dutyE) {
     psData.outputEEnabled = 1;
     Buzzer::play(2500, 100);
     return true;
+#endif
 }
 
 void disableOutputE() {
@@ -72,7 +81,9 @@ void disableOutputAB() {
 /// B侧电流采样->(COMP4<>DAC1CH1)->HRTIM External Event 7->TIMER B set -> A桥
 __attribute__((section(".code_in_ram"))) 
 void modeStateMachine() {
-#ifdef CALIBRATION_MODE
+#ifdef FIRST_TEST
+    psData.dcdcMode = BUCK;
+#elif defined(CALIBRATION_MODE)
     if (psData.dcdcMode == CALIBRATION) {
         // Lock to BUCK mode
     } else {
@@ -113,12 +124,34 @@ void modeStateMachine() {
     }
 #endif
 
+#ifdef NO_OUTPUT
+    HAL_HRTIM_WaveformOutputStop(
+        &hhrtim1, HRTIM_OUTPUT_TA1 + HRTIM_OUTPUT_TA2 + HRTIM_OUTPUT_TB1 +
+                     HRTIM_OUTPUT_TB2 + HRTIM_OUTPUT_TE1 + HRTIM_OUTPUT_TE2);
+    psData.outputABEnabled = 0;
+    psData.outputEEnabled = 0;
+
+#else
+
     // 根据状态操作HRTIM寄存器，并分别计算A和B的占空比
     // HRTIM_COMPAREUNIT_3是占空比上限
     // HRTIM_COMPAREUNIT_4是下限+消隐
     switch (psData.dcdcMode) {
         case BUCK:
         case CALIBRATION:
+#ifdef FIRST_TEST
+            // FIRST_TEST: 锁定 BUCK，固定 15% 占空比
+            // duty = 1 - CMP3/PERIOD => CMP3 = 0.85 * PERIOD
+            __HAL_HRTIM_SETCOMPARE(&hhrtim1, HRTIM_TIMERINDEX_TIMER_B,
+                                   HRTIM_COMPAREUNIT_3, HRTIM_PERIOD * 0.85f);
+            __HAL_HRTIM_SETCOMPARE(&hhrtim1, HRTIM_TIMERINDEX_TIMER_B,
+                                   HRTIM_COMPAREUNIT_4, HRTIM_PERIOD * 0.93f);
+            // B侧常开
+            __HAL_HRTIM_SETCOMPARE(&hhrtim1, HRTIM_TIMERINDEX_TIMER_A,
+                                   HRTIM_COMPAREUNIT_3, 0U);
+            psData.pcmMode = IB_VALLEY;
+            break;
+#else
             // A侧限制94%占空比
             __HAL_HRTIM_SETCOMPARE(&hhrtim1, HRTIM_TIMERINDEX_TIMER_B,
                                    HRTIM_COMPAREUNIT_4, HRTIM_PERIOD * 0.06f);
@@ -133,6 +166,7 @@ void modeStateMachine() {
             // psData.dutyA = psData.dutyByVoltage;
             // psData.dutyB = 1.0f;
             break;
+#endif
         case BUCKBOOST:
             // A侧限制94%占空比
             __HAL_HRTIM_SETCOMPARE(&hhrtim1, HRTIM_TIMERINDEX_TIMER_B,
@@ -212,6 +246,8 @@ void modeStateMachine() {
         default:
             break;
     }
+
+#endif // not NO_OUTPUT
 }
 
 } // namespace HRTIM
@@ -878,6 +914,12 @@ void HRTIM1_Master_IRQHandler(void) // 136kHz/8 sample
 
         Protection::checkShortCircuit();
 
+#ifdef FIRST_TEST
+
+
+
+#else // not FIRST_TEST
+
 #ifdef CALIBRATION_MODE
 
         // Simple P-controller for voltage regulation in BUCK mode
@@ -893,6 +935,8 @@ void HRTIM1_Master_IRQHandler(void) // 136kHz/8 sample
 #else
 
         PowerControl::updateMFLoop();
+
+#endif
 
 #endif
 

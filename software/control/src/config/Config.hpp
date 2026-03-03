@@ -7,6 +7,12 @@
 #define TEST_GPIO_Port GPIOC
 #define TEST_Pin GPIO_PIN_13
 
+// 这个优先级最高，完全禁止输出
+#define NO_OUTPUT
+// 这个会锁定buck模式，固定15%占空比，用于第一次上电防炸
+//#define FIRST_TEST
+// 它比CALIBRATION_MODE优先级高
+
 /*-------- HARDWARE CONFIG --------*/
 #define HW_VSENSE_RATIO     16.0f   // 33k:2.2k
 #define HW_ISENSE_RATIO     25.0f   // INA240A1 1/(20*0.002)

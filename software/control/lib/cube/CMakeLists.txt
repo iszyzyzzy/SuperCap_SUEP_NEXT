@@ -22,7 +22,7 @@ target_compile_options(cube_bsp PUBLIC
 )
 
 target_sources(cube_bsp PRIVATE
-    Core/Src/comm.c
+    ./comm.c
     Core/Src/adc.c
     Core/Src/comp.c
     Core/Src/dac.c
@@ -68,6 +68,7 @@ target_sources(cube_bsp PRIVATE
 )
 
 target_include_directories(cube_bsp PUBLIC
+    .
     Core/Inc
     Drivers/CMSIS/Include
     Drivers/CMSIS/Device/ST/STM32G4xx/Include

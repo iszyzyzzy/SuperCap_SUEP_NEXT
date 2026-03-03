@@ -1,20 +1,6 @@
-Language:        Cpp
-
-BasedOnStyle:    LLVM
-
-IndentWidth:     4
-TabWidth:        4
-UseTab:          Never
-
-BreakBeforeBraces: Attach
-
-PointerAlignment: Right
-
-IndentCaseLabels: true
-
-AllowShortFunctionsOnASingleLine: Inline
-AllowShortIfStatementsOnASingleLine: true
-AllowShortLoopsOnASingleLine: true
-Cpp11BracedListStyle: true
-NamespaceIndentation: Inner
-#AccessModifierOffset: -4
+CompileFlags:
+  Add: [
+    "--target=arm-none-eabi",
+    "-I", "C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/arm-none-eabi/include",
+    "-I", "C:/Program Files (x86)/GNU Arm Embedded Toolchain/10 2021.10/lib/gcc/arm-none-eabi/10.3.1/include",
+  ]

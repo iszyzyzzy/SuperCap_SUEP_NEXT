@@ -85,4 +85,7 @@ add_custom_command(TARGET firmware.elf POST_BUILD
             -DELF_FILE=$<TARGET_FILE:firmware.elf>
             -DLINKER_SCRIPT=${LINKER_SCRIPT}
             -P ${CMAKE_SOURCE_DIR}/cmake/check_memory.cmake
+    COMMAND ${CMAKE_COMMAND} -E cmake_echo_color --green "Build complete successfully"
+    COMMAND ${CMAKE_COMMAND} -E echo "Build type: ${CMAKE_BUILD_TYPE}"
+    COMMAND ${CMAKE_COMMAND} -E echo "ELF file: $<TARGET_FILE:firmware.elf>"
 )
